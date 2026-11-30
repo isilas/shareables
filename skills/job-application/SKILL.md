@@ -6,7 +6,7 @@ license: MIT
 
 # Job Application
 
-Version 1.0.0
+Version 1.1.0
 
 Prepare a truthful, targeted job application using an existing experience library, a résumé template, the actual job description and a user-controlled application tracker. Use when asked to apply, prepare, tailor, or tee up a specific job. The deliverable is a review-ready application, not an automatic submission.
 
@@ -20,6 +20,19 @@ Prepare a truthful, targeted job application using an existing experience librar
 
 ## 1. Establish the workspace (once)
 
+**Notion workspace.** If the applicant has duplicated the [Job Search Starter](https://app.notion.com/p/428c62083a6d8107b5c7df2a33cc2312) template, use it: Master Application Profile, Search, Resumes and portfolios, Interview prep, G · Company networking and the Job Application Tracker (views: All applications, To Do, Status board). Fetch the current schema before writing. Do not create a second tracker. If there is no workspace, offer to create one with the same structure, containing only the applicant's information.
+
+**Profile intake.** Ask in short grouped questions, then save confirmed answers to the Master Application Profile:
+- Aspirations: where they want their career in 3–5 years and what the next role should lead to.
+- Target roles and role families.
+- Countries or cities they would work in; for each, their work authorization and whether they need sponsorship. Record only what they choose to share; leave unknowns open.
+- Salary range, start date and notice period.
+- Résumé files, LinkedIn and portfolio links.
+
+Mark each field confirmed or open. When a form later asks something open or new, ask once, then write the confirmed answer back with the date so it can be reused.
+
+**Search intake.** Before any job discovery, ask how the applicant would like to search and save the answers to the Search page: job titles or role families, locations and remote/hybrid, sources (job boards, employer careers sites, an employer watchlist), must-haves, deal-breakers, and frequency (one search or a recurring check). Read the Search page before every later search. Learn from confirmed choices and skip reasons; do not infer dislikes from stale or agent-skipped jobs.
+
 Identify the applicant's approved experience library, original résumé templates, job tracker, private file storage and browser/autofill capabilities. Reuse an existing `cv` or experience-capture skill if available rather than creating competing records.
 
 If the library does not exist, collect the applicant's résumé variants, choose an editable master and inventory verified achievements by role with source references. Flag disagreements rather than choosing silently. Save the initial record, then ask concise grouped questions about missing work, outcomes, tools and scope. Maintain an additions-only history of confirmed facts and corrections. For an add-experience request, update the library and report the change without initiating an application.
@@ -28,13 +41,21 @@ A PDF can supply evidence and can be uploaded, but is not an editable Word templ
 
 ## 2. Validate the opportunity
 
+**Official postings only.** Third-party boards are for discovery. Before sharing a link or adding a job to the tracker, deduplicate by company, title, location and requisition, then find the exact posting on the employer's careers site or its officially linked application portal. Never substitute a careers homepage or a guessed URL; if the exact posting cannot be verified, say so and leave Job URL empty. A careers search page may be shared separately if labeled as a search. Distinguish "official listing visible" from "application form verified".
+
+**Freshness.** Mark postings older than 21 days, or confirmed closed, as Stale and keep their history. Flag unknown posting dates rather than presenting the job as active.
+
 Read the actual description and official employer posting. Record company, role, requisition ID if available, location, URL, advertised compensation/currency, deadline and date checked. Do not tailor from the title alone. If the description cannot be accessed, request the text. If the official posting is confirmed closed, record Stale and stop; suggest alternatives only if useful. If status cannot be verified, record Unknown rather than claiming it is open.
 
 Compare essential and preferred qualifications with evidence in the library. Separate demonstrated matches, transferable experience and gaps. Flag location, travel, work authorization and sponsorship requirements for applicant confirmation. A fit score, if requested, is a transparent judgment of evidence match, not a probability of being hired.
 
-Check the tracker for duplicate applications and prior contact. Add or update the record without overwriting existing notes. Stop if the applicant has already applied unless explicitly asked to update the record.
+Check the tracker for duplicate applications and prior contact. Add or update the record without overwriting existing notes: Job URL, Date Posted, salary range and currency, requisition, verification date and evidence in Notes, fit and work-authorization assessment. Verify the saved update and report missing links, stale records and uncertainties. Stop if the applicant has already applied unless explicitly asked to update the record.
 
 ## 3. Prepare a tailored application packet
+
+**Offer tailoring.** Whenever a posting comes up, ask whether the applicant wants a tailored résumé for this role before using an approved résumé as-is.
+
+**Résumé alignment gate.** At the start of every application, open the applicant's current approved résumé files (not older drafts) and compare them with the actual job description: required and preferred qualifications, tools, seniority, education and keywords. Separate explicit evidence, transferable experience and genuine gaps. Record in the tracker the file used, key matches, gaps and the decision: Use as-is, Tailor or Blocked. If the file or description cannot be read, stop and flag it.
 
 Select the closest approved résumé variant. Map each proposed change to an existing verified fact. Prioritize the most relevant skills and accomplishments; adjust the headline and summary if present, preserve employer names, employment dates and factual titles. Avoid keyword stuffing.
 
@@ -48,7 +69,9 @@ Save the packet in a private per-opportunity folder, e.g. `Applications/Company 
 
 ## 4. Fill the application
 
-Use the applicant-authorized browser or autofill method, such as a standard-form autofill extension or a browser-capable AI assistant. Tool availability and pricing vary; do not assume a specific product can operate the browser. When no browser is available, deliver a field-by-field answer sheet instead.
+Read the Master Application Profile before filling any form and use only confirmed fields.
+
+Use the applicant-authorized browser or autofill method. A standard-form autofill extension (for example Simplify Copilot) is usually cheaper and more reliable than having an AI assistant drive the browser end to end, which is token-expensive and breaks often on logins, uploads and custom forms. Tool availability and pricing vary; do not assume a specific product can operate the browser. When no browser is available, deliver a field-by-field answer sheet instead.
 
 Open the verified application and proceed through editable pages using the selected résumé and explicitly confirmed applicant answers. Ask the applicant to perform login, account creation, CAPTCHA and any credential entry. Leave consent, attestations, signatures, demographic and equal-opportunity questions for the applicant.
 
@@ -71,22 +94,36 @@ The applicant checks contact information, employment chronology, titles, attachm
 
 After the applicant explicitly confirms submission or provides reliable confirmation evidence, set Applied and record the actual submission date. Do not treat the current date as the submission date when confirmation comes later. Record confirmation/reference ID if available. If submission is not confirmed, retain Ready for review or Blocked.
 
-Draft a short personalized follow-up for an appropriate recruiter, hiring manager or team member when requested. Keep it grounded in the posting and the applicant's real qualifications. Do not send outreach without separate authorization. Add follow-up dates and outcomes to the private tracker, and avoid duplicates.
+On confirmed submission, set Next Action (for example: identify the recruiter, hiring manager or an alumni contact) with outreach due within two calendar days, and leave Action Done unchecked.
+
+**Company networking page.** After the first confirmed application to an employer, create or reuse one page for that company under G · Company networking. Link each role to it, and keep contacts, dated outreach, one shared draft and the next check together there. One message may cover several roles; record which roles it covered. On the Status board, keep one G · Networking card per active employer.
+
+Draft a short personalized follow-up for an appropriate recruiter, hiring manager or team member when requested. Keep it grounded in the posting and the applicant's real qualifications. Do not send outreach without separate authorization. Record Last Contacted only after outreach is confirmed. After sending, set the next check two days later unless a different date was agreed. When a task is done, check Action Done; when a new action is due, replace Next Action and its date and uncheck it. Keep outcomes in Notes and avoid duplicates.
+
+**To Do view.** Shows To Apply or Not Applied, plus Applied, Networked, Interview or Offer records with a Next Action and Action Done unchecked. Rejected, Stale and Skipped never appear; keep closed records rather than deleting them. A date property alone is not a notification: set a native reminder where supported, or say it could not be set. Whenever asked about jobs, review pending and overdue actions first.
 
 Capture confirmed corrections to experience records and approved recurring workflow preferences. Add a concise change-log entry for meaningful skill changes; keep private applicant data out of public skill updates.
 
 ## Completion checklist
 
-- [ ] Actual job description reviewed; posting status and duplicate check recorded.
+- [ ] Profile and Search preferences read; open questions asked once and saved back.
+- [ ] Exact official posting verified; freshness, posting status and duplicate check recorded.
+- [ ] Tailoring offered; résumé alignment decision recorded.
 - [ ] Qualifications mapped to evidence; gaps and critical questions flagged.
 - [ ] Tailored materials saved separately from originals and checked.
 - [ ] Form prepared or manual answer sheet delivered; no application submitted by the agent.
 - [ ] Applicant receives review handoff and unresolved questions.
 - [ ] Tracker reflects actual state; Applied only after confirmed submission.
+- [ ] Next action set (outreach within two days) and company networking page linked.
 
 ## Example invocation
 
 Use the job-application skill for this posting: [job URL]. Use my approved résumé and experience library, prepare the packet, fill the application where possible, and leave it ready for my review. Do not submit.
+
+## Changelog
+
+- 1.1.0 (2026-11-30): Added Notion starter workspace, profile and search intake, official-posting verification with 21-day freshness, résumé alignment gate, company networking pages, two-day follow-ups and To Do rules.
+- 1.0.0: Initial public edition.
 
 ## Sources and attribution
 
