@@ -5,7 +5,7 @@ Find roles, tailor résumés and track applications in Notion. You always submit
 You need Notion and Claude or ChatGPT with Notion connected.
 
 **1. Copy the Notion template**
-Open the [Job Search Starter](https://app.notion.com/p/428c62083a6d8107b5c7df2a33cc2312) and click **Duplicate**. You get a profile, a search page and an empty tracker, ready for your own information.
+Open the [Job Search Starter](https://app.notion.com/p/428c62083a6d8107b5c7df2a33cc2312) and click **Duplicate**. You get a profile, a search page and an empty tracker, ready for your own information. (A [frozen copy](notion-template/) is kept here too.)
 
 **2. Add the skill**
 Copy [`SKILL.md`](SKILL.md) into your agent's skills folder, or paste it in as instructions.
