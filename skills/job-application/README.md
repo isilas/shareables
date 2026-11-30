@@ -7,24 +7,30 @@ You need Notion and Claude or ChatGPT with Notion connected.
 **1. Copy the Notion template**
 Open the [Job Search Starter](https://app.notion.com/p/428c62083a6d8107b5c7df2a33cc2312) and click **Duplicate**. You get a profile, a search page and an empty tracker, ready for your own information. (A [frozen copy](notion-template/) is kept here too.)
 
-**2. Add the skill**
+**2. Connect Notion to your assistant**
+- **Claude:** go to **Settings → Connectors**, find **Notion**, click **Connect** and sign in.
+- **ChatGPT:** open **Apps** (or **Plugins**), find **Notion**, click **Connect** (or **Install plugin**) and sign in.
+
+Sign in to the same Notion workspace you duplicated the template into. To check it worked, ask: *"Can you see my Job Search Starter page in Notion?"*
+
+**3. Add the skill**
 Copy [`SKILL.md`](SKILL.md) into your agent's skills folder, or paste it in as instructions.
 
-**3. Build your profile**
+**4. Build your profile**
 Say:
 
 > Set up my job search from my Job Search Starter page. Ask me about my goals and work authorization, then save my profile.
 
 It will ask where you want your career to go, which roles you want, which countries you'd work in, and your work authorization or sponsorship needs for each. Skip anything you'd rather not share.
 
-**4. Choose how to search**
+**5. Choose how to search**
 Say:
 
 > Ask me how I'd like to search, save my answers to the Search page, then find matching jobs.
 
 You pick the job titles, locations, remote options, sources and how often to check. Matches go into your tracker.
 
-**5. Apply**
+**6. Apply**
 For each job, the assistant can tailor your résumé and draft answers. You review and submit.
 
 <details>
