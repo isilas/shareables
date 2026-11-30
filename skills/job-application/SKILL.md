@@ -6,7 +6,7 @@ license: MIT
 
 # Job Application
 
-Version 1.1.0
+Version 1.1.1
 
 Prepare a truthful, targeted job application using an existing experience library, a résumé template, the actual job description and a user-controlled application tracker. Use when asked to apply, prepare, tailor, or tee up a specific job. The deliverable is a review-ready application, not an automatic submission.
 
@@ -100,6 +100,8 @@ On confirmed submission, set Next Action (for example: identify the recruiter, h
 
 Draft a short personalized follow-up for an appropriate recruiter, hiring manager or team member when requested. Keep it grounded in the posting and the applicant's real qualifications. Do not send outreach without separate authorization. Record Last Contacted only after outreach is confirmed. After sending, set the next check two days later unless a different date was agreed. When a task is done, check Action Done; when a new action is due, replace Next Action and its date and uncheck it. Keep outcomes in Notes and avoid duplicates.
 
+**Optional timing and outreach experiment.** Personalized professional email may be more effective than LinkedIn alone. Prefer publicly listed work addresses; clearly label inferred addresses as unverified. Test Sunday evening applications and Monday or Friday morning outreach; compare response rates by channel and day. These are hypotheses, not requirements; do not delay timely applications or follow-ups. Never send without authorization.
+
 **To Do view.** Shows To Apply or Not Applied, plus Applied, Networked, Interview or Offer records with a Next Action and Action Done unchecked. Rejected, Stale and Skipped never appear; keep closed records rather than deleting them. A date property alone is not a notification: set a native reminder where supported, or say it could not be set. Whenever asked about jobs, review pending and overdue actions first.
 
 Capture confirmed corrections to experience records and approved recurring workflow preferences. Add a concise change-log entry for meaningful skill changes; keep private applicant data out of public skill updates.
@@ -121,6 +123,8 @@ Capture confirmed corrections to experience records and approved recurring workf
 Use the job-application skill for this posting: [job URL]. Use my approved résumé and experience library, prepare the packet, fill the application where possible, and leave it ready for my review. Do not submit.
 
 ## Changelog
+
+- 1.1.1 (2026-11-30): Added optional email outreach and timing experiments.
 
 - 1.1.0 (2026-11-30): Added Notion starter workspace, profile and search intake, official-posting verification with 21-day freshness, résumé alignment gate, company networking pages, two-day follow-ups and To Do rules.
 - 1.0.0: Initial public edition.
