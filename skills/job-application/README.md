@@ -31,7 +31,7 @@ Say:
 You pick the job titles, locations, remote options, sources and how often to check. Matches go into your tracker.
 
 **6. Apply**
-For each job, the assistant can tailor your résumé and draft answers. You review and submit.
+For each job, the assistant can tailor your résumé and draft answers. You review and submit. Your Application Board shows due dates for pending work and last contact dates for completed stages.
 
 <details>
 <summary>Can the AI fill in and submit applications for me?</summary>

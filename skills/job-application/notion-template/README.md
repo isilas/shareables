@@ -1,6 +1,6 @@
 # Notion template (frozen copy)
 
-A snapshot of the [Job Search Starter](https://app.notion.com/p/428c62083a6d8107b5c7df2a33cc2312) Notion template, frozen on 2026-11-30, in case the live page changes or goes away.
+A snapshot of the [Job Search Starter](https://app.notion.com/p/428c62083a6d8107b5c7df2a33cc2312) Notion template, frozen on 2026-12-01, in case the live page changes or goes away.
 
 **Easiest:** duplicate the live template.
 

@@ -4,7 +4,7 @@
 
 1. **Profile** — answer a few questions about your goals and work authorization.
 2. **Search** — tell the assistant how you'd like to find jobs.
-3. **To Do** — open the tracker's To Do view for your next application or follow-up.
+3. **To Do** — open the tracker's To Do view for your next action. On the Application Board, pending cards show due dates and completed stages show last contact.
 
 Sub-pages:
 - [Master Application Profile](pages/Master%20Application%20Profile.md)

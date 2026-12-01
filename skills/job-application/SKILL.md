@@ -6,7 +6,7 @@ license: MIT
 
 # Job Application
 
-Version 1.1.1
+Version 1.2.0
 
 Prepare a truthful, targeted job application using an existing experience library, a résumé template, the actual job description and a user-controlled application tracker. Use when asked to apply, prepare, tailor, or tee up a specific job. The deliverable is a review-ready application, not an automatic submission.
 
@@ -20,7 +20,7 @@ Prepare a truthful, targeted job application using an existing experience librar
 
 ## 1. Establish the workspace (once)
 
-**Notion workspace.** If the applicant has duplicated the [Job Search Starter](https://app.notion.com/p/428c62083a6d8107b5c7df2a33cc2312) template, use it: Master Application Profile, Search, Resumes and portfolios, Interview prep, G · Company networking and the Job Application Tracker (views: All applications, To Do, Status board). Fetch the current schema before writing. Do not create a second tracker. If there is no workspace, offer to create one with the same structure, containing only the applicant's information.
+**Notion workspace.** If the applicant has duplicated the [Job Search Starter](https://app.notion.com/p/428c62083a6d8107b5c7df2a33cc2312) template, use it: Master Application Profile, Search, Resumes and portfolios, Interview prep, G · Company networking and the Job Application Tracker (views: All applications, To Do, Application Board). Fetch the current schema before writing. Do not create a second tracker. If there is no workspace, offer to create one with the same structure, containing only the applicant's information.
 
 **Profile intake.** Ask in short grouped questions, then save confirmed answers to the Master Application Profile:
 - Aspirations: where they want their career in 3–5 years and what the next role should lead to.
@@ -86,23 +86,25 @@ Return a handoff with:
 - Fit evidence and gaps; résumé and cover letter used.
 - What was filled, what remains blank, and which questions require applicant attention.
 - Review-page link or redacted screenshot if available.
-- Tracker status: Ready for review, Blocked, or another accurate equivalent.
+- Keep the card in To Apply and record review readiness or blockers in Next Action.
 
 The applicant checks contact information, employment chronology, titles, attachments, work authorization, sponsorship, compensation, availability and every declaration. They read the résumé and cover letter before sending. Only the applicant clicks the final submission control. Do not send an application even if the applicant asks the skill to proceed automatically.
 
 ## 6. Record the outcome and follow up
 
-After the applicant explicitly confirms submission or provides reliable confirmation evidence, set Applied and record the actual submission date. Do not treat the current date as the submission date when confirmation comes later. Record confirmation/reference ID if available. If submission is not confirmed, retain Ready for review or Blocked.
+After the applicant explicitly confirms submission or provides reliable confirmation evidence, set Applied and record the actual submission date. Do not treat the current date as the submission date when confirmation comes later. Record confirmation/reference ID if available. If submission is not confirmed, keep To Apply and record what is pending.
 
 On confirmed submission, set Next Action (for example: identify the recruiter, hiring manager or an alumni contact) with outreach due within two calendar days, and leave Action Done unchecked.
 
-**Company networking page.** After the first confirmed application to an employer, create or reuse one page for that company under G · Company networking. Link each role to it, and keep contacts, dated outreach, one shared draft and the next check together there. One message may cover several roles; record which roles it covered. On the Status board, keep one G · Networking card per active employer.
+**Company networking page.** After the first confirmed application to an employer, create or reuse one page for that company under G · Company networking. Link each role to it, and keep contacts, dated outreach, one shared draft and the next check together there. One message may cover several roles; record which roles it covered. Use To Network for a planned message and Networked once it is sent. Record the actual contact date and keep the next follow-up due date separately. Use one company card per active employer.
 
-Draft a short personalized follow-up for an appropriate recruiter, hiring manager or team member when requested. Keep it grounded in the posting and the applicant's real qualifications. Do not send outreach without separate authorization. Record Last Contacted only after outreach is confirmed. After sending, set the next check two days later unless a different date was agreed. When a task is done, check Action Done; when a new action is due, replace Next Action and its date and uncheck it. Keep outcomes in Notes and avoid duplicates.
+Draft a short personalized follow-up for an appropriate recruiter, hiring manager or team member when requested. Keep it grounded in the posting and the applicant's real qualifications. Do not send outreach without separate authorization. Record Last Contacted from a confirmed exchange or completed interview. After sending, set the next check two days later unless a different date was agreed. When a task is done, check Action Done; when a new action is due, replace Next Action and its date and uncheck it. Keep outcomes in Notes and avoid duplicates.
 
 **Optional timing and outreach experiment.** Personalized professional email may be more effective than LinkedIn alone. Prefer publicly listed work addresses; clearly label inferred addresses as unverified. Test Sunday evening applications and Monday or Friday morning outreach; compare response rates by channel and day. These are hypotheses, not requirements; do not delay timely applications or follow-ups. Never send without authorization.
 
-**To Do view.** Shows To Apply or Not Applied, plus Applied, Networked, Interview or Offer records with a Next Action and Action Done unchecked. Rejected, Stale and Skipped never appear; keep closed records rather than deleting them. A date property alone is not a notification: set a native reminder where supported, or say it could not be set. Whenever asked about jobs, review pending and overdue actions first.
+**Application Board.** The Application Board shows due dates for To Apply, To Network and To Interview. Applied, Networked and Interviewed show the last confirmed contact date. Applied uses the submission date until another contact is recorded. For a confirmed interview, set To Interview and enter the scheduled date and time. Move to Interviewed when attendance is confirmed and record the contact date. Keep unknown dates blank. Preserve closed outcomes in All applications. For setup or rebuilding the board, use the [tracker schema](notion-template/tracker-schema.md).
+
+**To Do view.** Shows To Apply, To Network and To Interview, plus Applied, Networked, Interviewed or Offer records with a Next Action and Action Done unchecked. Rejected, Stale and Skipped never appear; keep closed records rather than deleting them. A date property alone is not a notification: set a native reminder where supported, or say it could not be set. Whenever asked about jobs, review pending and overdue actions first.
 
 Capture confirmed corrections to experience records and approved recurring workflow preferences. Add a concise change-log entry for meaningful skill changes; keep private applicant data out of public skill updates.
 
@@ -123,6 +125,8 @@ Capture confirmed corrections to experience records and approved recurring workf
 Use the job-application skill for this posting: [job URL]. Use my approved résumé and experience library, prepare the packet, fill the application where possible, and leave it ready for my review. Do not submit.
 
 ## Changelog
+
+- 1.2.0 (2026-12-01): Added six board stages, interview transitions and stage-specific dates.
 
 - 1.1.1 (2026-11-30): Added optional email outreach and timing experiments.
 
