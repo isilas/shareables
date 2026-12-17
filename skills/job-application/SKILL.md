@@ -6,7 +6,7 @@ license: MIT
 
 # Job Application
 
-Version 1.6.0
+Version 1.6.1
 
 Prepare a truthful, targeted job application using an existing experience library, a résumé template, the actual job description and a user-controlled application tracker. Use when asked to find jobs, schedule discovery, add a screenshot or link to the tracker, apply, prepare, tailor, or tee up a specific job. The deliverable is a review-ready application, not an automatic submission.
 
@@ -30,13 +30,24 @@ Prepare a truthful, targeted job application using an existing experience librar
 4. What did others rely on you for? Explore leadership, collaboration, teaching, initiative and recognition, including work outside formal jobs.
 5. What proof could back up each story: project links, reports, publications, photos, screenshots, charts, demos, awards or references? Ask what can be shared publicly versus kept private.
 
-Summarize each story in the applicant's own language: context → individual contribution → result → evidence. Ask them to confirm or correct it. Before closing the interview, ask where they want to work and whether any employer authorization support is needed, as applicable. Only then populate the Master Application Profile and experience library; keep confirmed facts, open questions, and private evidence references separate. Invite the applicant to add more stories over time. If they already have a master profile, use the interview to fill gaps rather than starting over.
+Summarize each story in the applicant's own language: context → individual contribution → result → evidence. Ask them to confirm or correct it.
+
+**Career direction and compensation (part of the same interview).** Continue conversationally, asking one or two questions at a time. Adapt the follow-ups to their stories rather than demanding exact job titles up front.
+
+1. What would you like to spend most of your working day doing? What parts of your previous work energized you, and what would you rather do less of?
+2. What kind of responsibility would you like next: hands-on specialist, senior individual contributor, technical lead, manager, consultant, or something else? What level of ownership or team leadership appeals to you?
+3. Are there industries, employers, problems or technologies that excite you? Where would you like this next role to take you in 3–5 years?
+4. What matters most in your next job: pay, growth, meaningful work, work-life balance, stability, flexibility, leadership or something else? Which are non-negotiable, and what would you trade off?
+5. What salary or compensation are you aiming for? If comfortable, what is your minimum acceptable amount and your stretch target? Clarify currency, annual/hourly basis, base pay versus total compensation, and location-specific expectations. Ask whether the minimum is a hard filter or a preference. If unsure, offer to research local salary benchmarks separately; do not invent a target, require past salary, or disclose a private minimum in application answers.
+6. Where do you want to work, what work arrangement suits you, and would you relocate? Ask about existing work authorization and any employer support needed in each target country, if applicable.
+
+Propose 3–5 plausible role families and adjacent job titles based on the applicant's verified strengths and stated interests. Explain briefly why each fits, separate aspirational moves from immediate-fit roles, and ask the applicant to rank or edit the shortlist. Do not assume that their previous title is their desired next title. Confirm the role shortlist, compensation preferences and trade-offs before populating the Master Application Profile, experience library and Search page; keep confirmed facts, open questions and private evidence references separate. Invite the applicant to add more stories over time. If they already have a master profile, use the interview to fill gaps rather than starting over.
 
 **Profile intake.** Ask in short grouped questions, then save confirmed answers to the Master Application Profile:
-- Aspirations: where they want their career in 3–5 years and what the next role should lead to.
-- Target roles and role families.
+- Aspirations: desired career direction in 3–5 years, preferred day-to-day work, scope/seniority, leadership or individual-contributor preference, industries and ranked priorities/deal-breakers.
+- Applicant-confirmed ranked target role families and adjacent titles, including stretch roles if desired.
 - Countries or cities they would work in; for each, their current work authorization (if relevant) and any employer sponsorship or other authorization support they need. Ask during the interview, never assume a nationality or specific immigration route. If authorization is irrelevant, mark not applicable; if unknown, leave open. No government ID or credential numbers.
-- Salary range, start date and notice period.
+- Compensation preferences: target, optional private minimum and stretch target, currency, annual/hourly, base or total, location-specific differences, and whether the minimum is a hard filter. Record separately any approved employer-facing salary answer; never infer it from a private minimum. Start date and notice period.
 - Résumé files, LinkedIn and portfolio links.
 
 Mark each field confirmed or open. When a form later asks something open or new, ask once, then write the confirmed answer back with the date so it can be reused.
@@ -45,7 +56,7 @@ Mark each field confirmed or open. When a form later asks something open or new,
 
 **Portfolio option.** Ask whether the applicant wants a portfolio. If yes, request a headshot and original project pictures/screenshots, captions, links and proof, including who created them and whether publication is permitted. Store private source material in Resumes and portfolios; record approved public assets separately. Offer the [Portfolio Website Creation skill](../portfolio-website-creation/SKILL.md) and reuse confirmed impact stories instead of repeating the interview. Do not publish anything or expose confidential work without approval.
 
-**Search intake.** Before any job discovery, ask how the applicant would like to search and save the answers to the Search page: job titles or role families, locations and remote/hybrid, sources (job boards, employer careers sites, an employer watchlist), must-haves, deal-breakers, and frequency (one search or a recurring check). Read the Search page before every later search. Learn from confirmed choices and skip reasons; do not infer dislikes from stale or agent-skipped jobs. Ask whether to use a minimum evidence-match threshold and an optional star for roles aligned with the applicant's long-term goals. A star marks a role, not its employer, and can remain after application. Use To Network for outreach about already-applied roles, not unsubmitted opportunities. Reserve Apply at Your Own Risk for an explicit employer restriction relevant to the applicant; uncertainty stays Needs review.
+**Search intake.** Before any job discovery, reuse the confirmed career direction, target roles, compensation and trade-offs from the interview. Ask how the applicant would like to search and save the answers to the Search page: job titles or role families, locations and remote/hybrid, sources (job boards, employer careers sites, an employer watchlist), must-haves, deal-breakers, and frequency (one search or a recurring check). Read the Search page before every later search. Use confirmed compensation preferences; compare like-for-like currency, pay basis and base versus total, and flag undisclosed or incomparable pay for review rather than inventing a salary or rejecting it automatically unless the applicant explicitly wants that filter. Learn from confirmed choices and skip reasons; do not infer dislikes from stale or agent-skipped jobs. Ask whether to use a minimum evidence-match threshold and an optional star for roles aligned with the applicant's long-term goals. A star marks a role, not its employer, and can remain after application. Use To Network for outreach about already-applied roles, not unsubmitted opportunities. Reserve Apply at Your Own Risk for an explicit employer restriction relevant to the applicant; uncertainty stays Needs review.
 
 **Daily discovery.** Offer the [daily job discovery guide](daily-job-discovery.md): a recurring chatbot search, local Career-Ops scanner, Google Jobs searches, LinkedIn daily alerts, or employer alerts. Ask the applicant which method, frequency, timezone/time and shortlist size they prefer. Test a search and tracker write before enabling a recurring task; never imply an automation was scheduled if unsupported. Use confirmed Search preferences, exact official links, duplicate checks and the freshness rules on each run. Report actual new records and any errors. Never submit applications or contact people as part of discovery.
 
@@ -145,6 +156,8 @@ Capture confirmed corrections to experience records and approved recurring workf
 Use the job-application skill for this posting: [job URL]. Use my approved résumé and experience library, prepare the packet, fill the application where possible, and leave it ready for my review. Do not submit.
 
 ## Changelog
+
+- 1.6.1 (2026-12-16): Expanded the conversational intake to identify preferred work, role scope, career priorities and compensation; confirm a ranked role shortlist and carry preferences into discovery.
 
 - 1.6.0 (2026-12-16): Added daily discovery options, a reusable scheduled chatbot prompt, and screenshot/link shorthand capture into the applicant's tracker.
 
