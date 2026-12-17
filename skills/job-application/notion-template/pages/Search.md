@@ -6,11 +6,18 @@ How would you like to find jobs? Choose role families, locations, remote eligibi
 
 - Which job titles or role families?
 - Where: cities/countries, remote or hybrid? Reuse confirmed country-specific authorization needs from the Master Application Profile; ask if they haven't been established.
-- Where to look: LinkedIn, Indeed, company careers pages, a watchlist of employers?
+- Where to look: Google Jobs, LinkedIn, Indeed, company careers pages, a watchlist of employers?
 - Must-haves, deal-breakers and minimum evidence-match threshold?
 - Which roles deserve a star for alignment with your long-term career direction, even after applying?
 - How should employer-stated authorization restrictions be distinguished from unknown policies? Use a risk label only for explicit relevant restrictions; keep unknowns for review.
-- How often: one search now, or a weekly check?
+- How often: one search now, daily (recommended), or weekly? Preferred local time and timezone?
+- Which method: recurring chatbot search, Career-Ops local scanner, Google Jobs, LinkedIn daily job alerts or employer alerts? How many strong new roles per run?
+
+## Daily search and quick capture
+
+Use the [daily discovery guide](../../daily-job-discovery.md) for setup, a recurring chatbot prompt and the screenshot workflow. Test that the assistant can search and write to your own tracker before scheduling anything. If scheduling is unavailable, set a reminder and run the search manually.
+
+When you see a job, upload a screenshot or paste a link and say **add**. The assistant finds the exact employer posting, checks duplicates, records the role and reports the outcome. It must not submit an application.
 
 ## Your answers
 
