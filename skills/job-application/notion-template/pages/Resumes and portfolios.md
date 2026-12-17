@@ -4,7 +4,7 @@ Use confirmed impact stories from the Master Application Profile. Add only appro
 
 ## Choose your résumé template
 
-Use the [résumé template guide](https://github.com/isilas/shareables/tree/main/skills/job-application/resume-templates). Choose an original Markdown starter, Oh My CV, Word/Google Docs, LaTeX or a visual builder. Keep an existing template if you prefer it. Customize the typography, sections and positioning to fit your goals; use only confirmed impact stories.
+Use the [résumé template guide](https://github.com/isilas/shareables/tree/main/skills/job-application/resume-templates). Choose an original Markdown starter, Oh My CV, Word/Google Docs, LaTeX or a visual builder. Keep an existing template if you prefer it. Customize the typography, sections and positioning to fit your goals; use only confirmed impact stories. Follow the [one-page tailoring rules](https://github.com/isilas/shareables/blob/main/skills/job-application/resume-templates/tailoring-rules.md): exactly one page by default, reverse-chronological roles, verified job keywords, readable type and final rendered PDF checks. Longer résumés need a justified, approved exception.
 
 - Chosen editor and template:
 - Preferred customization and section order:

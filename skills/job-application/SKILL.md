@@ -6,7 +6,7 @@ license: MIT
 
 # Job Application
 
-Version 1.6.2
+Version 1.7.0
 
 Prepare a truthful, targeted job application using an existing experience library, a résumé template, the actual job description and a user-controlled application tracker. Use when asked to find jobs, schedule discovery, add a screenshot or link to the tracker, apply, prepare, tailor, or tee up a specific job. The deliverable is a review-ready application, not an automatic submission.
 
@@ -87,11 +87,11 @@ Check the tracker for duplicate applications and prior contact. Add or update th
 
 **Résumé alignment gate.** At the start of every application, open the applicant's current approved résumé files (not older drafts) and compare them with the actual job description: required and preferred qualifications, tools, seniority, education and keywords. Separate explicit evidence, transferable experience and genuine gaps. Record in the tracker the file used, key matches, gaps and the decision: Use as-is, Tailor or Blocked. If the file or description cannot be read, stop and flag it.
 
-Select the closest approved résumé variant. Map each proposed change to an existing verified fact. Prioritize the most relevant skills and accomplishments; adjust the headline and summary if present, preserve employer names, employment dates and factual titles. Avoid keyword stuffing.
+**Apply the [résumé tailoring rules](resume-templates/tailoring-rules.md) on every build.** Read the current Master Application Profile and the exact posting before writing; stop if either is unavailable. Select the closest approved résumé variant. Map each change to a verified fact. Keep experience in reverse chronological order, selecting and rewording relevant bullets rather than reordering jobs. Use a concise role-specific headline, focused summary if present and compact skill groups. Use exact posting keywords only when supported by evidence, ideally in Skills and Summary or a bullet. Check keyword coverage in the exported PDF and report matched vs missing. Preserve titles, dates, education, and the applicant's voice.
 
-For a Word master, preserve the original structure and formatting by editing a copy. Inspect the replaceable text blocks and their original lengths. As a conservative template-fit rule, keep each replacement no longer than its original block and preserve block counts and styles. Do not add an absent summary without permission. If safe editing is impossible, return clearly labeled replacements. For Markdown/CSS, preserve the selected template and inspect the exported output. The default target is a concise 1–2-page résumé when compatible with the template; do not claim exact pagination without a reliable render.
+For a Word master, preserve the original structure and formatting by editing a copy. Inspect the replaceable text blocks and their original lengths. As a conservative template-fit rule, keep each replacement no longer than its original block and preserve block counts and styles. Do not add an absent summary without permission. If safe editing is impossible, return clearly labeled replacements. For Markdown/CSS, preserve the selected template and inspect the exported output. **Exactly one page by default for industry résumés.** Aim to fill roughly 92% of page height with relevant verified evidence if available; don't pad. If it spills, remove the least relevant content before shrinking text; keep body type at approximately 9 pt or larger. Two well-filled pages require a justified role/market exception and applicant approval; academic CVs can be longer. Count pages after export and do not claim exact pagination without a reliable render.
 
-Check the saved output for factual provenance, dates, titles, formatting, text extraction, readability and relevant keywords. Fix errors or report the exact limitation. Give the applicant a short change summary and honest gap list.
+Check the saved output against the mandatory [final checklist](resume-templates/tailoring-rules.md#4-mandatory-final-checks): actual page count, visual render of every page, meaningful fill, template, reverse chronology, factual provenance, clickable links, text extraction/reading order, exact keyword coverage and file size (<5 MB or employer limit). Fix errors or report the exact limitation. Give the applicant the headline, short change summary, keyword matches/missing terms, reworded bullets to confirm, and honest gap list.
 
 Draft a cover letter when useful or required: under 250 words by default, with a specific reason for interest, two substantiated examples and a brief acknowledgment of a material gap if relevant. Do not invent motivation; ask for it if needed.
 
@@ -146,7 +146,7 @@ Capture confirmed corrections to experience records and approved recurring workf
 - [ ] Exact official posting verified; freshness, posting status and duplicate check recorded.
 - [ ] Tailoring offered; résumé alignment decision recorded.
 - [ ] Qualifications mapped to evidence; gaps and critical questions flagged.
-- [ ] Tailored materials saved separately from originals and checked.
+- [ ] Tailored materials saved separately from originals and checked: actual one-page PDF (unless approved exception), reverse chronology, meaningful fill, keyword report, render, text extraction and file size.
 - [ ] Form prepared or manual answer sheet delivered; no application submitted by the agent.
 - [ ] Applicant receives review handoff and unresolved questions.
 - [ ] Tracker reflects actual state; Applied only after confirmed submission.
@@ -157,6 +157,8 @@ Capture confirmed corrections to experience records and approved recurring workf
 Use the job-application skill for this posting: [job URL]. Use my approved résumé and experience library, prepare the packet, fill the application where possible, and leave it ready for my review. Do not submit.
 
 ## Changelog
+
+- 1.7.0 (2026-12-16): Adapted the personal tailored-résumé quality rules into a public, one-page-first workflow with reverse chronology, fill checks, evidence-backed keyword checks, and mandatory PDF validation.
 
 - 1.6.2 (2026-12-16): Added PDF résumé examples and an explicit interview opt-in for daily discovery that reads the current Master Application Profile every run.
 

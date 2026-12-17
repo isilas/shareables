@@ -36,12 +36,14 @@ These are links to independent resources, not redistributed templates. Check cur
 
 ## Customize it
 
+**One page is the default for industry résumés.** Follow the [mandatory tailoring and PDF quality rules](tailoring-rules.md). The samples illustrate different content layouts; fill your own résumé with relevant confirmed evidence and aim for a full, readable page.
+
 1. Choose an editor, layout and target role. Ask whether the applicant already has a résumé they like before replacing it. Show at least two appropriate options with the tradeoffs, starting with the repository files. Do not require an external service.
 2. Use the interview-confirmed Master Application Profile to fill the template. Lead with accomplishments and relevant skills; put education first only when it strengthens the case (for example, early career).
 3. Customize the typography, section order, colors and spacing to your preference. Keep clear headings, dates, readable type and enough whitespace. Prefer a single-column layout and text over icons-only labels for applications that use automated parsing. A visually rich portfolio can be separate.
-4. Turn each verified story into a concise bullet: **action + problem/scope + approach + result**. Use specific numbers only when confirmed; a meaningful qualitative outcome is better than a made-up statistic. Keep job titles and dates accurate.
-5. Save the editable source plus an approved PDF. Choose A4 or US Letter for the target market, and adjust rather than force one page if more space is justified (academic CVs may be longer). For an employer submission, follow the requested file format.
-6. Inspect the exported document on screen and check PDF text extraction/copy-paste and reading order. Ensure contact details, links, dates, sections and page breaks are correct. No template guarantees ATS performance.
+4. Turn each verified story into a concise bullet: **action + problem/scope + approach + result**. Use specific numbers only when confirmed; a meaningful qualitative outcome is better than a made-up statistic. Keep job titles and dates accurate. List roles in reverse chronological order; match supported keywords from the actual job description, then verify them in the PDF.
+5. Save the editable source plus an approved PDF. Choose A4 or US Letter for the target market. Export exactly one page by default; trim low-relevance content instead of shrinking type below about 9 pt. Aim for roughly 92% page-height fill using relevant confirmed evidence, not filler. Use two well-filled pages only with a justified, approved exception (academic CVs may be longer). For an employer submission, follow the requested file format.
+6. Count actual pages, render and inspect every page, check file size (under 5 MB or employer limit), exact confirmed keyword coverage, and PDF text extraction/copy-paste and reading order. Ensure contact details, links, dates, sections and page breaks are correct. No template guarantees ATS performance.
 
 ### Ask your assistant
 
