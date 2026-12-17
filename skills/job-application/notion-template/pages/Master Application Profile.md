@@ -9,6 +9,7 @@ Start with a conversational impact interview (voice mode or dictation recommende
 - Who benefited? What changed, and how do you know? What was the baseline, result, scale or timeline?
 - What do colleagues rely on you for? What recognition, initiative, collaboration or leadership should we capture?
 - What evidence exists, such as project photos, reports, screenshots, demos, links, publications or awards? Which may be shared publicly?
+- Where do you want to work (cities, countries, remote/hybrid)? For each country, if relevant, what authorization do you already have, and what employer support or sponsorship would you need? Skip if not applicable; do not provide government ID numbers or private documents.
 
 ## Confirmed experience and achievements
 

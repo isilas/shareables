@@ -4,17 +4,21 @@ Start with your story, not a job application. Build a reusable profile of what y
 
 ## Get started
 
-**1. Copy the Notion template**
+**1. Get everything from GitHub**
 
-Open the [Job Search Starter](https://app.notion.com/p/428c62083a6d8107b5c7df2a33cc2312) and click **Duplicate**. You get a master profile, search preferences, portfolio and interview pages, and an empty tracker. A [downloadable template snapshot](notion-template/) is available too.
+Use the [self-contained Job Search Starter](notion-template/) folder. It includes the blank Markdown pages, tracker CSV, complete schema, formulas, views and setup instructions. No access to the author's Notion is needed.
 
-**2. Connect Notion to your assistant**
+**2. Connect your own Notion workspace**
 
-Connect Notion from your assistant's Apps/Connectors settings (ChatGPT or Claude), using the workspace where you duplicated the template. Ask: *"Can you see my Job Search Starter page?"*
+Connect Notion from your assistant's Apps/Connectors settings (ChatGPT or Claude), choosing your own workspace. You can instead use the Markdown and CSV locally if you prefer.
 
-**3. Add the skill**
+**3. Add the skill and build your workspace**
 
-Copy [`SKILL.md`](SKILL.md) into your agent's skills folder, or paste its contents as instructions.
+Copy [`SKILL.md`](SKILL.md) into your agent's skills folder, or paste its contents as instructions. Then say:
+
+> Read the Shareables job application skill and all files in https://github.com/isilas/shareables/tree/main/skills/job-application/notion-template. Build the Job Search Starter in my Notion workspace with one empty tracker, correct property types, formula and all three views. Verify the setup, then interview me.
+
+[Manual setup instructions](notion-template/) are also included.
 
 **4. Have an interview**
 
@@ -24,7 +28,7 @@ Try voice mode or dictation if you can — talk naturally about your work instea
 
 Bring your existing résumé if you have one. Expect questions like: What are you proud of? What problem did you solve? What did you personally do? What changed because of it? How can you show that?
 
-After the interview, record confirmed experience, achievements, goals, target roles, locations, work authorization, compensation, availability and standard application answers. No made-up metrics or credentials; anything unknown stays open.
+During the interview, ask which locations and countries the applicant wants to work in, their existing work authorization in each, and whether they need any employer support; skip this if not relevant and never assume a particular nationality or visa. After the interview, record confirmed experience, achievements, goals, target roles, location and applicable authorization, compensation, availability and standard application answers. No made-up metrics or credentials; anything unknown stays open.
 
 **5. Gather evidence and optionally build a portfolio**
 

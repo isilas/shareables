@@ -11,7 +11,7 @@ Free, reusable resources and AI agent skills for practical projects.
 
 ### Get started
 
-Copy a skill's `SKILL.md` into your AI agent's skills folder, or paste its contents in as instructions. Bring your own résumé, project evidence and accounts; the skills don't need access to the author's.
+Copy a skill's `SKILL.md` into your AI agent's skills folder, or paste its contents in as instructions. Bring your own résumé, project evidence and accounts; the skills don't need access to the author's. The [complete job-search starter](skills/job-application/notion-template/) is included here as Markdown, CSV and setup instructions; no shared Notion template is required.
 
 Start the job-search skill with a conversational interview (voice mode or text), then choose a preferred application method. Interested in the experimental JobApply assistant? [Tell us what you'd want](https://github.com/isilas/shareables/issues/new?title=Interested%20in%20JobApply) — no code is published here.
 
