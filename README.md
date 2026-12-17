@@ -7,7 +7,7 @@ Free, reusable resources and AI agent skills for practical projects.
 | Skill | What it does |
 | --- | --- |
 | [Portfolio Website Creation](skills/portfolio-website-creation/SKILL.md) | Builds an evidence-grounded portfolio site with searchable projects and deployment checks. |
-| [Job Application](skills/job-application/SKILL.md) | Interviews you about your impact, builds a reusable profile, finds roles, offers [résumé templates](skills/job-application/resume-templates/), supports [targeted networking](skills/job-application/networking.md), and tracks applications in Notion. You always submit. **[Start here →](skills/job-application/README.md)** |
+| [Job Application](skills/job-application/SKILL.md) | Interviews you about your impact, builds a reusable profile, finds roles through [daily searches and screenshot capture](skills/job-application/daily-job-discovery.md), offers [résumé templates](skills/job-application/resume-templates/), supports [targeted networking](skills/job-application/networking.md), and tracks applications in Notion. You always submit. **[Start here →](skills/job-application/README.md)** |
 
 ### Get started
 
