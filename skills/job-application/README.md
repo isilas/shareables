@@ -44,6 +44,10 @@ Collect pictures of projects, screenshots, reports, demos, publications, awards 
 
 Choose titles, locations, remote options, sources, requirements and search frequency. The tracker keeps next actions, deadlines, networking and interview history.
 
+**Set up a daily job search.** Choose a scheduled chatbot search, Career-Ops' local scanner, Google Jobs searches, LinkedIn daily alerts or employer alerts. The [daily job discovery guide](daily-job-discovery.md) has setup steps and a copy-paste prompt for finding, checking and adding new matching roles to your tracker. Test a run before scheduling it.
+
+**See an interesting job?** Take a screenshot, upload it to your chatbot and simply say **“add”**. The assistant should find the official employer posting, check for duplicates, add the job to your existing tracker and tell you what was saved. A job link works too. No application is submitted.
+
 ## Choose your application tools
 
 Use the approach that suits you. You do not need to sign up for any additional service.
