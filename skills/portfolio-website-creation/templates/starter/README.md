@@ -1,0 +1,9 @@
+# Original portfolio starter
+
+Copy `index.html`, `styles.css`, `script.js`, `.nojekyll` and `LICENSE` into the root of your own GitHub Pages repository. Edit the HTML directly (no dependency installation). Choose `data-theme="studio"`, `data-theme="research"` or `data-theme="gallery"` in the opening HTML tag. Start a local server with `python -m http.server 8000` and preview the files at `http://localhost:8000`.
+
+The sample names and project outcomes are fictional. Replace all sample content from the confirmed interview and private evidence index; remove the sample notice only when the result is accurate. Swap the non-image project area for real approved images using `<img src="./assets/projects/project-slug/cover.webp" alt="Describe the actual image" loading="lazy" width="1200" height="800">`. The header can optionally include a portrait and approved résumé link. Add case-study pages when a project needs more space; use relative links. Add publication/awards/experience sections if relevant, never dummy content.
+
+Add each project as an article with a meaningful title, category, tags, introduction, and details covering challenge, individual role, approach, and verified outcome. Update the category options when adding new categories. Search uses project text and category values. With JavaScript disabled all projects remain readable. The starter intentionally has no contact form, external fonts, remote assets, analytics, or external calls.
+
+Run the [deployment checklist](../../github-pages.md) before publishing. Keep a copy of the original MIT license when redistributing the starter. Static HTML/link/category checks and search/filter/reset logic checks passed; this template has not been visually browser-tested in all three themes; the building assistant must run the actual mobile/desktop checks with the applicant's real content.

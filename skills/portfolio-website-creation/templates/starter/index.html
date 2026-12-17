@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en" data-theme="studio">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fictional sample portfolio. Replace with your approved professional introduction.">
+  <title>Jordan Taylor | Portfolio example</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell nav">
+      <a class="wordmark" href="./">Jordan Taylor</a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="shell">
+    <p class="sample-note">Fictional portfolio example. Replace all sample claims before publishing your own site.</p>
+    <section class="hero" aria-labelledby="hero-title">
+      <!-- Optional approved headshot: insert an img with class="portrait" here. -->
+      <div>
+        <p class="specialty">Process improvement · Data analysis</p>
+        <h1 id="hero-title">Better systems.<br>Clearer decisions.</h1>
+        <p class="intro">I'm Jordan, an operations professional who turns workflow problems into practical improvements through data, documentation and thoughtful automation.</p>
+        <a class="button" href="#work">Explore my projects <span aria-hidden="true">↘</span></a>
+        <!-- Add a real, approved résumé PDF or contact link only when available. -->
+      </div>
+    </section>
+    <section id="work" aria-labelledby="work-title">
+      <div class="section-head">
+        <h2 id="work-title">Selected projects</h2>
+        <p>Work spanning analysis, automation and process design.</p>
+      </div>
+      <div id="filters" class="filters" hidden>
+        <div><label for="search">Search projects</label><input type="search" id="search" placeholder="Skill, project or keyword"></div>
+        <div><label for="category">Category</label><select id="category"><option value="">All projects</option><option value="automation">Automation</option><option value="analytics">Analytics</option></select></div>
+        <button type="button" id="reset">Clear</button>
+      </div>
+      <p id="results" class="status" aria-live="polite"></p>
+      <div class="projects" id="project-list">
+        <article class="project" data-category="automation" aria-labelledby="project-one">
+          <!-- Place an approved project photo above .project-body when available. -->
+          <div class="project-body">
+            <p class="project-kind">Workflow automation</p>
+            <h3 id="project-one">Weekly reporting redesign</h3>
+            <p class="outcome">4 hours → 1 hour</p>
+            <p>Reduced the amount of manual preparation needed for a recurring operations report.</p>
+            <ul class="tags" aria-label="Skills"><li>Excel</li><li>Process mapping</li><li>Documentation</li></ul>
+            <details><summary>Read case study</summary><dl><dt>Challenge</dt><dd>Reporting required manual consolidation from multiple spreadsheets.</dd><dt>My contribution</dt><dd>Mapped the existing workflow, built a reusable template and documented each step.</dd><dt>Outcome</dt><dd>Preparation time fell from four hours to one hour in this fictional example.</dd></dl></details>
+          </div>
+        </article>
+        <article class="project" data-category="analytics" aria-labelledby="project-two">
+          <div class="project-body">
+            <p class="project-kind">Service analytics</p>
+            <h3 id="project-two">Service performance dashboard</h3>
+            <p class="outcome">One shared view</p>
+            <p>Made service-request volumes, response times and unresolved cases easier to understand.</p>
+            <ul class="tags" aria-label="Skills"><li>Power BI</li><li>Data cleaning</li><li>Communication</li></ul>
+            <details><summary>Read case study</summary><dl><dt>Challenge</dt><dd>Team leads relied on separate status updates.</dd><dt>My contribution</dt><dd>Consolidated datasets and designed the dashboard with input from stakeholders.</dd><dt>Outcome</dt><dd>Leads could review key trends together in one place.</dd></dl></details>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="about" class="about" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <p>My focus is combining practical problem solving with clear communication. I enjoy working across teams, finding bottlenecks and making improvements that are easy for others to maintain.</p>
+      <!-- Add approved experience, education, awards, publications and contact links as appropriate. -->
+    </section>
+  </main>
+  <footer class="shell footer"><p>Jordan Taylor · Portfolio example</p><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>
