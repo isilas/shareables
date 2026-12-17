@@ -30,11 +30,15 @@ Bring your existing résumé if you have one. Expect questions like: What are yo
 
 During the interview, ask which locations and countries the applicant wants to work in, their existing work authorization in each, and whether they need any employer support; skip this if not relevant and never assume a particular nationality or visa. After the interview, record confirmed experience, achievements, goals, target roles, location and applicable authorization, compensation, availability and standard application answers. No made-up metrics or credentials; anything unknown stays open.
 
-**5. Gather evidence and optionally build a portfolio**
+**5. Choose and customize a résumé template**
+
+Start with an existing résumé you like or choose from the [résumé template guide](resume-templates/). It includes three editable Markdown layouts, Oh My CV (the author's preferred tool), Word/Google Docs, LaTeX and visual builders. Customize the layout, wording and section order for your goals, using the interview-confirmed experience. Keep an editable master and an approved PDF.
+
+**6. Gather evidence and optionally build a portfolio**
 
 Collect pictures of projects, screenshots, reports, demos, publications, awards and links. A professional headshot is useful but optional. Separate material you can publish from material that must stay private. Then try the [Portfolio Website Creation skill](../portfolio-website-creation/SKILL.md) if you'd like a website alongside your résumé.
 
-**6. Search and track**
+**7. Search and track**
 
 > Ask me how I'd like to search, save my preferences, and find matching roles on official employer websites.
 
@@ -57,6 +61,8 @@ Check each provider's current availability, pricing, privacy terms, supported si
 
 We're experimenting with **JobApply**, a separate application assistant. It's not publicly released here. Would you use a tool that helps prepare and fill job applications with your own reviewed profile? [Let us know in a GitHub issue](https://github.com/isilas/shareables/issues/new?title=Interested%20in%20JobApply). Tell us what you'd want it to do (e.g., local processing, supported ATSs, resume selection, or review-before-submit). Please do not include private applicant data.
 
-## Apply and follow up
+## Apply, network and follow up
 
 For each selected job, review the tailored résumé, answers and attachments, and submit yourself. Update Notion after confirmation. The Application Board separates pending work (due dates) from completed stages (actual contact dates).
+
+Don't stop at applying. Use the [networking playbook](networking.md) to find people who have posted openings on LinkedIn, alumni, people in similar roles, hiring managers and recruiters. Try warm introductions when you have them; make a respectful cold approach otherwise. Ask the assistant to draft concise, specific outreach emails or LinkedIn messages based on your experience and the actual person.

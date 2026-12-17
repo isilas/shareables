@@ -6,7 +6,7 @@ license: MIT
 
 # Job Application
 
-Version 1.4.0
+Version 1.5.0
 
 Prepare a truthful, targeted job application using an existing experience library, a résumé template, the actual job description and a user-controlled application tracker. Use when asked to apply, prepare, tailor, or tee up a specific job. The deliverable is a review-ready application, not an automatic submission.
 
@@ -40,6 +40,8 @@ Summarize each story in the applicant's own language: context → individual con
 - Résumé files, LinkedIn and portfolio links.
 
 Mark each field confirmed or open. When a form later asks something open or new, ask once, then write the confirmed answer back with the date so it can be reused.
+
+**Résumé template choice.** After confirming the Master Application Profile, check for an existing résumé template the applicant likes. Offer a short list from the [résumé template guide](resume-templates/), including the bundled professional, early-career and technical/research Markdown layouts, Oh My CV (Markdown/CSS), Word/Google Docs, LaTeX and visual builders. Ask the applicant to choose an editor, design and section order; encourage customization of typography, spacing, content and layout to fit their audience. Populate only from confirmed stories. Preserve an editable private master and approved PDF; inspect the output and copy-paste/text extraction. No template guarantees ATS performance. Never upload private information to an external builder without the applicant's approval.
 
 **Portfolio option.** Ask whether the applicant wants a portfolio. If yes, request a headshot and original project pictures/screenshots, captions, links and proof, including who created them and whether publication is permitted. Store private source material in Resumes and portfolios; record approved public assets separately. Offer the [Portfolio Website Creation skill](../portfolio-website-creation/SKILL.md) and reuse confirmed impact stories instead of repeating the interview. Do not publish anything or expose confidential work without approval.
 
@@ -110,7 +112,9 @@ On confirmed submission, set Next Action (for example: identify the recruiter, h
 
 **Company networking page.** After the first confirmed application to an employer, create or reuse one page for that company under G · Company networking. Link each role to it, and keep contacts, dated outreach, one shared draft and the next check together there. One message may cover several roles; record which roles it covered. Use To Network for a planned message and Networked once it is sent. Record the actual contact date and keep the next follow-up due date separately. Use one company card per active employer.
 
-Draft a short personalized follow-up for an appropriate recruiter, hiring manager or team member when requested. Keep it grounded in the posting and the applicant's real qualifications. Do not send outreach without separate authorization. Record Last Contacted from a confirmed exchange or completed interview. After sending, set the next check two days later unless a different date was agreed. When a task is done, check Action Done; when a new action is due, replace Next Action and its date and uncheck it. Keep outcomes in Notes and avoid duplicates.
+**Find relevant people.** Use the [networking playbook](networking.md). Prioritize recent public LinkedIn posts sharing the actual opening or explicitly hiring for the team, hiring managers when confirmed, alumni (especially people from the applicant's alma mater in the same or related roles), similar-role employees and relevant recruiters. Check current title, post date, role/team fit, and a source link; distinguish a confirmed hiring manager from a possible lead. Use genuine mutual connections to seek a warm intro where possible, but encourage respectful cold outreach if no warm route exists. Pre-application informational networking can be recorded in company notes without marking a role applied or moving it to To Network.
+
+Draft a short personalized follow-up for an appropriate recruiter, hiring manager or team member when requested. Use the person's specific post, connection or relevant work as the opening, one verified achievement tailored to the role, and a brief direct ask; offer a subject line and channel-specific drafts. Make it easy to reply, avoid invented familiarity, generic mass messaging or unverified private email addresses. Check for replies after two days; do not treat that check as an instruction to send repeated reminders. Allow roughly a working week for a polite nudge unless context calls for something else. Respect opt-outs. Keep it grounded in the posting and the applicant's real qualifications. Do not send outreach without separate authorization. Record Last Contacted from a confirmed exchange or completed interview. After sending, set the next check two days later unless a different date was agreed. When a task is done, check Action Done; when a new action is due, replace Next Action and its date and uncheck it. Keep outcomes in Notes and avoid duplicates.
 
 **Optional timing and outreach experiment.** Personalized professional email may be more effective than LinkedIn alone. Prefer publicly listed work addresses; clearly label inferred addresses as unverified. Test Sunday evening applications and Monday or Friday morning outreach; compare response rates by channel and day. These are hypotheses, not requirements; do not delay timely applications or follow-ups. Never send without authorization.
 
@@ -137,6 +141,8 @@ Capture confirmed corrections to experience records and approved recurring workf
 Use the job-application skill for this posting: [job URL]. Use my approved résumé and experience library, prepare the packet, fill the application where possible, and leave it ready for my review. Do not submit.
 
 ## Changelog
+
+- 1.5.0 (2026-12-16): Added résumé template choices with three original Markdown starters and a targeted networking and outreach playbook.
 
 - 1.4.0 (2026-12-16): Self-contained GitHub-only starter, synchronized tracker stages, views and filters, with country-neutral authorization intake.
 

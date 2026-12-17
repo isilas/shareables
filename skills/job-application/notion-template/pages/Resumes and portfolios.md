@@ -2,6 +2,15 @@
 
 Use confirmed impact stories from the Master Application Profile. Add only approved résumé files and links.
 
+## Choose your résumé template
+
+Use the [résumé template guide](https://github.com/isilas/shareables/tree/main/skills/job-application/resume-templates). Choose an original Markdown starter, Oh My CV, Word/Google Docs, LaTeX or a visual builder. Keep an existing template if you prefer it. Customize the typography, sections and positioning to fit your goals; use only confirmed impact stories.
+
+- Chosen editor and template:
+- Preferred customization and section order:
+- Approved editable master and PDF:
+- Target role variants:
+
 ## Evidence checklist
 
 - Original project photos, diagrams, screenshots, charts, demos, publications, awards and links
