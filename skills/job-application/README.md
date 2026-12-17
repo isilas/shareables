@@ -24,9 +24,18 @@ Copy [`SKILL.md`](SKILL.md) into your agent's skills folder, or paste its conten
 
 Try voice mode or dictation if you can — talk naturally about your work instead of spending time writing perfect bullets. Text works too. Start with:
 
-> Interview me about the impact I've had in my work, studies and projects. Ask a few questions at a time. Help me identify my strongest accomplishments, my individual contribution and the evidence. Then show me the draft and fill my Master Application Profile once I confirm it.
+> Interview me about the impact I've had in my work, studies and projects. Ask a few questions at a time. Help me identify my strongest accomplishments, my individual contribution and the evidence. Ask me what kind of work I want to do next, my career priorities and salary expectations, then suggest several role families and let me choose. Then show me the draft and fill my Master Application Profile once I confirm it.
 
 Bring your existing résumé if you have one. Expect questions like: What are you proud of? What problem did you solve? What did you personally do? What changed because of it? How can you show that?
+
+The interview also helps you figure out what you're actually looking for:
+
+- What kind of work would you enjoy doing most days? What would you prefer to avoid?
+- Would you rather specialize, lead projects, manage people, consult, or explore another path? Which industries or problems interest you?
+- What do you value most: compensation, growth, flexibility, stability, work-life balance or leadership? What are your deal-breakers?
+- What salary would you like to earn? If comfortable, share a target, minimum and stretch goal; clarify currency, base versus total pay and location. Your private minimum is not automatically an employer-facing answer.
+
+Ask the chatbot to suggest three to five role families and adjacent job titles, explaining their fit. Rank or refine them before starting the search. You can leave salary or other preferences open if you're unsure.
 
 During the interview, ask which locations and countries the applicant wants to work in, their existing work authorization in each, and whether they need any employer support; skip this if not relevant and never assume a particular nationality or visa. After the interview, record confirmed experience, achievements, goals, target roles, location and applicable authorization, compensation, availability and standard application answers. No made-up metrics or credentials; anything unknown stays open.
 
