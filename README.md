@@ -7,11 +7,13 @@ Free, reusable resources and AI agent skills for practical projects.
 | Skill | What it does |
 | --- | --- |
 | [Portfolio Website Creation](skills/portfolio-website-creation/SKILL.md) | Builds an evidence-grounded portfolio site with searchable projects and deployment checks. |
-| [Job Application](skills/job-application/SKILL.md) | Finds roles, tailors résumés, tracks applications and follow-ups in Notion. You always submit. **[Start here →](skills/job-application/README.md)** |
+| [Job Application](skills/job-application/SKILL.md) | Interviews you about your impact, builds a reusable profile, finds roles, tailors résumés and tracks applications in Notion. You always submit. **[Start here →](skills/job-application/README.md)** |
 
 ### Get started
 
 Copy a skill's `SKILL.md` into your AI agent's skills folder, or paste its contents in as instructions. Bring your own résumé, project evidence and accounts; the skills don't need access to the author's.
+
+Start the job-search skill with a conversational interview (voice mode or text), then choose a preferred application method. Interested in the experimental JobApply assistant? [Tell us what you'd want](https://github.com/isilas/shareables/issues/new?title=Interested%20in%20JobApply) — no code is published here.
 
 Example request: *Use the portfolio-website-creation skill to build my engineering portfolio from my résumé and project materials. Test the mobile layout before publishing.*
 

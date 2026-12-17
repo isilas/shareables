@@ -1,44 +1,58 @@
 # Job search with AI
 
-Find roles, tailor résumés and track applications in Notion. You always submit.
+Start with your story, not a job application. Build a reusable profile of what you've actually accomplished, find matching roles, tailor résumés, and track applications and follow-ups in Notion. You always submit.
 
-You need Notion and Claude or ChatGPT with Notion connected.
+## Get started
 
 **1. Copy the Notion template**
-Open the [Job Search Starter](https://app.notion.com/p/428c62083a6d8107b5c7df2a33cc2312) and click **Duplicate**. You get a profile, a search page and an empty tracker, ready for your own information. (A [frozen copy](notion-template/) is kept here too.)
+
+Open the [Job Search Starter](https://app.notion.com/p/428c62083a6d8107b5c7df2a33cc2312) and click **Duplicate**. You get a master profile, search preferences, portfolio and interview pages, and an empty tracker. A [downloadable template snapshot](notion-template/) is available too.
 
 **2. Connect Notion to your assistant**
-- **Claude:** go to **Settings → Connectors**, find **Notion**, click **Connect** and sign in.
-- **ChatGPT:** open **Apps** (or **Plugins**), find **Notion**, click **Connect** (or **Install plugin**) and sign in.
 
-Sign in to the same Notion workspace you duplicated the template into. To check it worked, ask: *"Can you see my Job Search Starter page in Notion?"*
+Connect Notion from your assistant's Apps/Connectors settings (ChatGPT or Claude), using the workspace where you duplicated the template. Ask: *"Can you see my Job Search Starter page?"*
 
 **3. Add the skill**
-Copy [`SKILL.md`](SKILL.md) into your agent's skills folder, or paste it in as instructions.
 
-**4. Build your profile**
-Say:
+Copy [`SKILL.md`](SKILL.md) into your agent's skills folder, or paste its contents as instructions.
 
-> Set up my job search from my Job Search Starter page. Ask me about my goals and work authorization, then save my profile.
+**4. Have an interview**
 
-It will ask where you want your career to go, which roles you want, which countries you'd work in, and your work authorization or sponsorship needs for each. Skip anything you'd rather not share.
+Try voice mode or dictation if you can — talk naturally about your work instead of spending time writing perfect bullets. Text works too. Start with:
 
-**5. Choose how to search**
-Say:
+> Interview me about the impact I've had in my work, studies and projects. Ask a few questions at a time. Help me identify my strongest accomplishments, my individual contribution and the evidence. Then show me the draft and fill my Master Application Profile once I confirm it.
 
-> Ask me how I'd like to search, save my answers to the Search page, then find matching jobs.
+Bring your existing résumé if you have one. Expect questions like: What are you proud of? What problem did you solve? What did you personally do? What changed because of it? How can you show that?
 
-You pick the job titles, locations, remote options, sources and how often to check. Matches go into your tracker.
+After the interview, record confirmed experience, achievements, goals, target roles, locations, work authorization, compensation, availability and standard application answers. No made-up metrics or credentials; anything unknown stays open.
 
-**6. Apply**
-For each job, the assistant can tailor your résumé and draft answers. You review and submit. Your Application Board shows due dates for pending work and last contact dates for completed stages.
+**5. Gather evidence and optionally build a portfolio**
 
-<details>
-<summary>Can the AI fill in and submit applications for me?</summary>
+Collect pictures of projects, screenshots, reports, demos, publications, awards and links. A professional headshot is useful but optional. Separate material you can publish from material that must stay private. Then try the [Portfolio Website Creation skill](../portfolio-website-creation/SKILL.md) if you'd like a website alongside your résumé.
 
-Claude or ChatGPT can drive your browser through a whole application, but it uses a lot of tokens and often breaks on login pages, uploads and custom forms.
+**6. Search and track**
 
-For filling out forms, try [Simplify Copilot](https://chrome.google.com/webstore/detail/simplify-copilot-autofill/pbanhockgagggenencehbnadejlgchfc) — a free browser extension that autofills most application forms from your profile. Use the assistant for tailoring and tracking, and Simplify for the forms.
+> Ask me how I'd like to search, save my preferences, and find matching roles on official employer websites.
 
-Found a browser automation that works reliably (Grok, Jev or something else)? [Open an issue](https://github.com/isilas/shareables/issues) and let me know.
-</details>
+Choose titles, locations, remote options, sources, requirements and search frequency. The tracker keeps next actions, deadlines, networking and interview history.
+
+## Choose your application tools
+
+Use the approach that suits you. You do not need to sign up for any additional service.
+
+| Option | Useful for |
+| --- | --- |
+| Manual + this skill | Full control; prepare tailored documents and an answer sheet, then enter and submit yourself. |
+| [Simplify Copilot](https://help.simplify.jobs/en/articles/2415391-use-copilot-to-autofill-applications) | Browser-based autofill and document selection. Turn off automatic submission and review every field. |
+| [Applyify](https://applyify.co/) | Job discovery and document tailoring, with optional auto-apply. Only use features compatible with reviewing and submitting personally; its auto-apply mode submits for you. |
+| [Career-Ops](https://github.com/career-ops-hq/career-ops) | Open-source, locally run AI job-search tooling for role evaluation, tailored materials, tracking and form preparation. You submit. |
+
+Check each provider's current availability, pricing, privacy terms, supported sites and settings. These are independent tools, not endorsements or included integrations. Keep Notion as your tracker and confirm submissions before marking them Applied.
+
+### Interested in JobApply?
+
+We're experimenting with **JobApply**, a separate application assistant. It's not publicly released here. Would you use a tool that helps prepare and fill job applications with your own reviewed profile? [Let us know in a GitHub issue](https://github.com/isilas/shareables/issues/new?title=Interested%20in%20JobApply). Tell us what you'd want it to do (e.g., local processing, supported ATSs, resume selection, or review-before-submit). Please do not include private applicant data.
+
+## Apply and follow up
+
+For each selected job, review the tailored résumé, answers and attachments, and submit yourself. Update Notion after confirmation. The Application Board separates pending work (due dates) from completed stages (actual contact dates).

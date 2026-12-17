@@ -6,7 +6,7 @@ license: MIT
 
 # Portfolio Website Creation
 
-Version 1.0.0 — public edition.
+Version 1.1.0 — public edition.
 
 ## Purpose
 
@@ -14,6 +14,8 @@ Create or redesign a professional portfolio website that helps recruiters, clien
 
 ## 1. Gather verified content and set direction
 
+- Start by checking for an existing Master Application Profile and impact stories from the [Job Application skill](../job-application/SKILL.md). If there is no useful profile, recommend a short voice-mode or dictation interview (text is fine). Ask about their proudest projects, the problem, their personal contribution, techniques, leadership, measurable outcomes and proof; confirm a summary before treating it as a factual source. Ask one or two questions at a time.
+- Request an optional professional headshot and actual project photographs, screenshots, figures, diagrams, demos, reports and links. For each, record the caption, ownership/credit, the claim it supports and public-use permission. Keep unpublished/confidential evidence private; give the user the choice to omit or redact it.
 - Identify target audience, professional positioning, preferred aesthetic, existing site/repository, approved résumé, headshot, experience library, and project evidence. Ask only about material gaps.
 - Use verified roles, dates, achievements, metrics, skills and public evidence; distinguish the owner's contribution from the team's work. Resolve conflicts or use neutral wording. Never invent claims or expose internal notes, private résumé variants or unapproved personal information.
 - For a redesign, inspect the existing repository tree, pages, assets, shared CSS and JavaScript, deployment branch and history. For a new site, choose a simple maintainable stack, such as static HTML/CSS/JS on GitHub Pages when appropriate.

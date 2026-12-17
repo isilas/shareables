@@ -1,16 +1,31 @@
 # Master Application Profile
 
-What would you like your next role to lead to? Record confirmed goals, experience and standard form answers here. For each target country, record only the work authorization and sponsorship answers you choose to use. Leave unknowns open.
+Start with a conversational impact interview (voice mode or dictation recommended; text is fine). Ask one or two questions at a time and confirm the summary before filling this page. You can skip anything.
 
-## Questions to answer
+## Impact interview
 
-- Where do you want your career to be in 3–5 years?
-- What kinds of roles do you want next?
-- Which countries or cities would you work in?
-- For each country: your work authorization, and whether you'd need sponsorship.
-- Salary range and start date.
-- Links: résumé, LinkedIn, portfolio.
+- Tell me about work, studies or projects you are proud of. What problem or opportunity existed?
+- What did you personally do or lead? How did you approach it, and what tools or methods did you use?
+- Who benefited? What changed, and how do you know? What was the baseline, result, scale or timeline?
+- What do colleagues rely on you for? What recognition, initiative, collaboration or leadership should we capture?
+- What evidence exists, such as project photos, reports, screenshots, demos, links, publications or awards? Which may be shared publicly?
 
-## Your answers
+## Confirmed experience and achievements
 
-_Leave this blank — your assistant fills it in with you._
+_Leave blank — your assistant fills this in with you._
+
+For each story: role/project and dates | problem | individual contribution | tools | result and metric (if confirmed) | source/evidence reference | public or private | date confirmed.
+
+## Career goals and application facts
+
+_Leave blank — fill after the interview._
+
+- Career direction in 3–5 years and next role families
+- Locations, remote/hybrid preference, willingness to relocate
+- Work authorization and sponsorship needs by country (only confirmed answers)
+- Compensation/currency, availability and notice period
+- Employment history, education, credentials, skills, contact details and approved résumé/LinkedIn/portfolio links
+- Reusable screening answers: exact question, confirmed answer and date
+- Open questions or conflicting facts — do not guess
+
+Keep sensitive credentials and private evidence out of public repositories. Maintain a dated record of confirmed corrections.

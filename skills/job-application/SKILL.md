@@ -6,7 +6,7 @@ license: MIT
 
 # Job Application
 
-Version 1.2.0
+Version 1.3.0
 
 Prepare a truthful, targeted job application using an existing experience library, a résumé template, the actual job description and a user-controlled application tracker. Use when asked to apply, prepare, tailor, or tee up a specific job. The deliverable is a review-ready application, not an automatic submission.
 
@@ -22,6 +22,16 @@ Prepare a truthful, targeted job application using an existing experience librar
 
 **Notion workspace.** If the applicant has duplicated the [Job Search Starter](https://app.notion.com/p/428c62083a6d8107b5c7df2a33cc2312) template, use it: Master Application Profile, Search, Resumes and portfolios, Interview prep, G · Company networking and the Job Application Tracker (views: All applications, To Do, Application Board). Fetch the current schema before writing. Do not create a second tracker. If there is no workspace, offer to create one with the same structure, containing only the applicant's information.
 
+**Start with an impact interview (before filling the master profile).** Recommend voice mode or ordinary dictation so the applicant can talk naturally; text is equally welcome. Ask one or two prompts at a time, listen, and follow up on specifics. Review existing résumés first if provided. Aim for 3–5 strong stories rather than a questionnaire dump.
+
+1. What are you proudest of having built, improved, solved, or led? What was happening before?
+2. What did you personally do? What decisions, tools, methods or difficult tradeoffs were yours?
+3. Who benefited and what changed? Ask for a baseline, outcome, scale, time, cost, quality, revenue, adoption, or other appropriate measure. If numbers are unknown, use confirmed qualitative outcomes; never invent estimates.
+4. What did others rely on you for? Explore leadership, collaboration, teaching, initiative and recognition, including work outside formal jobs.
+5. What proof could back up each story: project links, reports, publications, photos, screenshots, charts, demos, awards or references? Ask what can be shared publicly versus kept private.
+
+Summarize each story in the applicant's own language: context → individual contribution → result → evidence. Ask them to confirm or correct it. Only then populate the Master Application Profile and experience library; keep confirmed facts, open questions, and private evidence references separate. Invite the applicant to add more stories over time. If they already have a master profile, use the interview to fill gaps rather than starting over.
+
 **Profile intake.** Ask in short grouped questions, then save confirmed answers to the Master Application Profile:
 - Aspirations: where they want their career in 3–5 years and what the next role should lead to.
 - Target roles and role families.
@@ -31,7 +41,9 @@ Prepare a truthful, targeted job application using an existing experience librar
 
 Mark each field confirmed or open. When a form later asks something open or new, ask once, then write the confirmed answer back with the date so it can be reused.
 
-**Search intake.** Before any job discovery, ask how the applicant would like to search and save the answers to the Search page: job titles or role families, locations and remote/hybrid, sources (job boards, employer careers sites, an employer watchlist), must-haves, deal-breakers, and frequency (one search or a recurring check). Read the Search page before every later search. Learn from confirmed choices and skip reasons; do not infer dislikes from stale or agent-skipped jobs.
+**Portfolio option.** Ask whether the applicant wants a portfolio. If yes, request a headshot and original project pictures/screenshots, captions, links and proof, including who created them and whether publication is permitted. Store private source material in Resumes and portfolios; record approved public assets separately. Offer the [Portfolio Website Creation skill](../portfolio-website-creation/SKILL.md) and reuse confirmed impact stories instead of repeating the interview. Do not publish anything or expose confidential work without approval.
+
+**Search intake.** Before any job discovery, ask how the applicant would like to search and save the answers to the Search page: job titles or role families, locations and remote/hybrid, sources (job boards, employer careers sites, an employer watchlist), must-haves, deal-breakers, and frequency (one search or a recurring check). Read the Search page before every later search. Learn from confirmed choices and skip reasons; do not infer dislikes from stale or agent-skipped jobs. Ask whether to use a minimum evidence-match threshold and an optional star for roles aligned with the applicant's long-term goals. A star marks a role, not its employer, and can remain after application. Use To Network for outreach about already-applied roles, not unsubmitted opportunities. If the tracker uses an 'Apply at your own risk' label for work authorization, reserve it for an explicit employer restriction relevant to the applicant; uncertainty stays Needs review.
 
 Identify the applicant's approved experience library, original résumé templates, job tracker, private file storage and browser/autofill capabilities. Reuse an existing `cv` or experience-capture skill if available rather than creating competing records.
 
@@ -47,7 +59,7 @@ A PDF can supply evidence and can be uploaded, but is not an editable Word templ
 
 Read the actual description and official employer posting. Record company, role, requisition ID if available, location, URL, advertised compensation/currency, deadline and date checked. Do not tailor from the title alone. If the description cannot be accessed, request the text. If the official posting is confirmed closed, record Stale and stop; suggest alternatives only if useful. If status cannot be verified, record Unknown rather than claiming it is open.
 
-Compare essential and preferred qualifications with evidence in the library. Separate demonstrated matches, transferable experience and gaps. Flag location, travel, work authorization and sponsorship requirements for applicant confirmation. A fit score, if requested, is a transparent judgment of evidence match, not a probability of being hired.
+Compare essential and preferred qualifications with evidence in the library. Separate demonstrated matches, transferable experience and gaps. Flag location, travel, work authorization and sponsorship requirements for applicant confirmation. A fit score, if requested, is a transparent judgment of evidence match, not a probability of being hired. If the existing tracker calls a qualitative match field Odds, explain that the label is a heuristic, not a calibrated hiring probability.
 
 Check the tracker for duplicate applications and prior contact. Add or update the record without overwriting existing notes: Job URL, Date Posted, salary range and currency, requisition, verification date and evidence in Notes, fit and work-authorization assessment. Verify the saved update and report missing links, stale records and uncertainties. Stop if the applicant has already applied unless explicitly asked to update the record.
 
@@ -71,7 +83,7 @@ Save the packet in a private per-opportunity folder, e.g. `Applications/Company 
 
 Read the Master Application Profile before filling any form and use only confirmed fields.
 
-Use the applicant-authorized browser or autofill method. A standard-form autofill extension (for example Simplify Copilot) is usually cheaper and more reliable than having an AI assistant drive the browser end to end, which is token-expensive and breaks often on logins, uploads and custom forms. Tool availability and pricing vary; do not assume a specific product can operate the browser. When no browser is available, deliver a field-by-field answer sheet instead.
+Ask the applicant to choose an application method; none is mandatory. Present [the available options](README.md#choose-your-application-tools): manual review and entry, Simplify Copilot, Applyify (search/document tools only if it cannot preserve manual submission), or Career-Ops. Offer the experimental JobApply interest link, not code or an available download. Explain that third-party features, fees and privacy terms may change; never transmit the master profile or enable auto-submit without the applicant's decision. This workflow always requires the applicant to submit; disable any automatic submission setting or choose another method. Keep Notion as the source of truth and reconcile any external tracker only after confirmation. When no browser is available, deliver a field-by-field answer sheet instead.
 
 Open the verified application and proceed through editable pages using the selected résumé and explicitly confirmed applicant answers. Ask the applicant to perform login, account creation, CAPTCHA and any credential entry. Leave consent, attestations, signatures, demographic and equal-opportunity questions for the applicant.
 
@@ -102,7 +114,7 @@ Draft a short personalized follow-up for an appropriate recruiter, hiring manage
 
 **Optional timing and outreach experiment.** Personalized professional email may be more effective than LinkedIn alone. Prefer publicly listed work addresses; clearly label inferred addresses as unverified. Test Sunday evening applications and Monday or Friday morning outreach; compare response rates by channel and day. These are hypotheses, not requirements; do not delay timely applications or follow-ups. Never send without authorization.
 
-**Application Board.** The Application Board shows due dates for To Apply, To Network and To Interview. Applied, Networked and Interviewed show the last confirmed contact date. Applied uses the submission date until another contact is recorded. For a confirmed interview, set To Interview and enter the scheduled date and time. Move to Interviewed when attendance is confirmed and record the contact date. Keep unknown dates blank. Preserve closed outcomes in All applications. For setup or rebuilding the board, use the [tracker schema](notion-template/tracker-schema.md).
+**Application Board.** The Application Board shows due dates for To Apply, To Network and To Interview. Applied, Networked and Interviewed show the last confirmed contact date. Applied uses the submission date until another contact is recorded. For a confirmed interview, set To Interview and enter the scheduled date and time. Move to Interviewed when attendance is confirmed and record the contact date. Keep unknown dates blank. Preserve closed outcomes in All applications. For setup or rebuilding the board, use the [tracker schema](notion-template/tracker-schema.md); the frozen schema may lag the live workspace, so fetch the actual properties and saved views first, preserving existing rows and options.
 
 **To Do view.** Shows To Apply, To Network and To Interview, plus Applied, Networked, Interviewed or Offer records with a Next Action and Action Done unchecked. Rejected, Stale and Skipped never appear; keep closed records rather than deleting them. A date property alone is not a notification: set a native reminder where supported, or say it could not be set. Whenever asked about jobs, review pending and overdue actions first.
 
@@ -125,6 +137,8 @@ Capture confirmed corrections to experience records and approved recurring workf
 Use the job-application skill for this posting: [job URL]. Use my approved résumé and experience library, prepare the packet, fill the application where possible, and leave it ready for my review. Do not submit.
 
 ## Changelog
+
+- 1.3.0 (2026-12-16): Added voice-first impact interview, confirmed master profile, portfolio evidence intake, and optional application tool selection.
 
 - 1.2.0 (2026-12-01): Added six board stages, interview transitions and stage-specific dates.
 
