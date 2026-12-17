@@ -4,7 +4,9 @@ How would you like to find jobs? Choose role families, locations, remote eligibi
 
 ## Questions to answer
 
-- Which job titles or role families?
+- Which ranked role families and adjacent titles were confirmed in the Master Application Profile? Which stretch roles should be included?
+- Preferred work, scope/seniority, industries, priorities and deal-breakers? Reuse the interview answers.
+- Compensation target, currency, annual/hourly basis, base/total pay, location-specific differences and any hard minimum? Keep private thresholds private, and decide how to treat unlisted compensation (flag for review by default).
 - Where: cities/countries, remote or hybrid? Reuse confirmed country-specific authorization needs from the Master Application Profile; ask if they haven't been established.
 - Where to look: Google Jobs, LinkedIn, Indeed, company careers pages, a watchlist of employers?
 - Must-haves, deal-breakers and minimum evidence-match threshold?
