@@ -9,7 +9,19 @@ Start with a conversational impact interview (voice mode or dictation recommende
 - Who benefited? What changed, and how do you know? What was the baseline, result, scale or timeline?
 - What do colleagues rely on you for? What recognition, initiative, collaboration or leadership should we capture?
 - What evidence exists, such as project photos, reports, screenshots, demos, links, publications or awards? Which may be shared publicly?
+
+## Career direction and compensation interview
+
+Ask these conversationally, one or two at a time. It is fine not to know your exact next title yet.
+
+- What would you enjoy doing most days? What work would you rather do less of?
+- What responsibilities appeal to you: hands-on work, specialist expertise, technical leadership, management, consulting or something else?
+- What industries, employers or problems interest you, and where do you want to be in 3–5 years?
+- What matters most in your next job (salary, growth, stability, flexibility, work-life balance, impact, leadership)? What are your non-negotiables?
+- What compensation are you targeting? If comfortable, specify a private minimum and stretch goal, currency, annual/hourly basis, base versus total compensation and any location differences. Is the minimum a hard requirement or a preference? Leave unknowns open. Do not share private salary thresholds with employers without approval.
 - Where do you want to work (cities, countries, remote/hybrid)? For each country, if relevant, what authorization do you already have, and what employer support or sponsorship would you need? Skip if not applicable; do not provide government ID numbers or private documents.
+
+Propose 3–5 role families and adjacent titles using confirmed strengths and interests, then ask the applicant to rank or revise them. Distinguish immediately realistic roles from aspirational ones.
 
 ## Confirmed experience and achievements
 
@@ -21,10 +33,12 @@ For each story: role/project and dates | problem | individual contribution | too
 
 _Leave blank — fill after the interview._
 
-- Career direction in 3–5 years and next role families
+- Career direction in 3–5 years; desired day-to-day work, scope/seniority, leadership preference, industries, priorities and deal-breakers
+- Ranked confirmed role families, adjacent titles and optional stretch roles
 - Locations, remote/hybrid preference, willingness to relocate
 - Work authorization and sponsorship needs by country (only confirmed answers)
-- Compensation/currency, availability and notice period
+- Compensation: target, optional private minimum and stretch, currency, annual/hourly basis, base/total pay, location and hard filter versus preference; approved employer-facing answer (separate, if confirmed)
+- Availability and notice period
 - Employment history, education, credentials, skills, contact details and approved résumé/LinkedIn/portfolio links
 - Reusable screening answers: exact question, confirmed answer and date
 - Open questions or conflicting facts — do not guess
