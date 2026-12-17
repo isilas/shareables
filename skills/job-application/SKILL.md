@@ -1,14 +1,14 @@
 ---
 name: job-application
-description: Prepare and tailor truthful job applications from verified experience, fill forms with human review, track outcomes, and never submit on the applicant's behalf.
+description: Discover matching jobs daily, capture screenshots or links into a tracker, prepare and tailor truthful applications, fill forms with human review, and never submit on the applicant's behalf.
 license: MIT
 ---
 
 # Job Application
 
-Version 1.5.1
+Version 1.6.0
 
-Prepare a truthful, targeted job application using an existing experience library, a résumé template, the actual job description and a user-controlled application tracker. Use when asked to apply, prepare, tailor, or tee up a specific job. The deliverable is a review-ready application, not an automatic submission.
+Prepare a truthful, targeted job application using an existing experience library, a résumé template, the actual job description and a user-controlled application tracker. Use when asked to find jobs, schedule discovery, add a screenshot or link to the tracker, apply, prepare, tailor, or tee up a specific job. The deliverable is a review-ready application, not an automatic submission.
 
 ## Non-negotiable rules
 
@@ -46,6 +46,10 @@ Mark each field confirmed or open. When a form later asks something open or new,
 **Portfolio option.** Ask whether the applicant wants a portfolio. If yes, request a headshot and original project pictures/screenshots, captions, links and proof, including who created them and whether publication is permitted. Store private source material in Resumes and portfolios; record approved public assets separately. Offer the [Portfolio Website Creation skill](../portfolio-website-creation/SKILL.md) and reuse confirmed impact stories instead of repeating the interview. Do not publish anything or expose confidential work without approval.
 
 **Search intake.** Before any job discovery, ask how the applicant would like to search and save the answers to the Search page: job titles or role families, locations and remote/hybrid, sources (job boards, employer careers sites, an employer watchlist), must-haves, deal-breakers, and frequency (one search or a recurring check). Read the Search page before every later search. Learn from confirmed choices and skip reasons; do not infer dislikes from stale or agent-skipped jobs. Ask whether to use a minimum evidence-match threshold and an optional star for roles aligned with the applicant's long-term goals. A star marks a role, not its employer, and can remain after application. Use To Network for outreach about already-applied roles, not unsubmitted opportunities. Reserve Apply at Your Own Risk for an explicit employer restriction relevant to the applicant; uncertainty stays Needs review.
+
+**Daily discovery.** Offer the [daily job discovery guide](daily-job-discovery.md): a recurring chatbot search, local Career-Ops scanner, Google Jobs searches, LinkedIn daily alerts, or employer alerts. Ask the applicant which method, frequency, timezone/time and shortlist size they prefer. Test a search and tracker write before enabling a recurring task; never imply an automation was scheduled if unsupported. Use confirmed Search preferences, exact official links, duplicate checks and the freshness rules on each run. Report actual new records and any errors. Never submit applications or contact people as part of discovery.
+
+**Quick capture.** When the applicant sends a screenshot, job link or pasted posting and says “add”, use the [quick-capture protocol](daily-job-discovery.md#3-the-next-time-you-see-a-job-just-screenshot-it-and-say-add). Extract each selected role, find the exact official posting, deduplicate, and save it into the existing tracker using the current schema and the validation rules below. Explicitly selected roles may be captured even below the automatic discovery threshold; flag gaps. Preserve existing application status/history. If verification fails, flag it in Notes and leave Job URL blank. Report which records were actually saved and which need review; if tracker access is missing give import-ready rows, not a false success. Stop after capture; no tailoring, form filling or submission unless separately requested.
 
 Identify the applicant's approved experience library, original résumé templates, job tracker, private file storage and browser/autofill capabilities. Reuse an existing `cv` or experience-capture skill if available rather than creating competing records.
 
@@ -141,6 +145,8 @@ Capture confirmed corrections to experience records and approved recurring workf
 Use the job-application skill for this posting: [job URL]. Use my approved résumé and experience library, prepare the packet, fill the application where possible, and leave it ready for my review. Do not submit.
 
 ## Changelog
+
+- 1.6.0 (2026-12-16): Added daily discovery options, a reusable scheduled chatbot prompt, and screenshot/link shorthand capture into the applicant's tracker.
 
 - 1.5.1 (2026-12-16): Included a self-contained worked résumé in Markdown and editable HTML/print CSS for direct agent use.
 
