@@ -6,6 +6,7 @@ Pick a layout that fits your experience, target role and preferred editor. Start
 
 **No résumé-builder website is required.** Use either version of the same original fictional sample:
 
+- [Worked example — PDF](worked-example.pdf): view or download the finished one-page sample directly on GitHub.
 - [Worked example — Markdown](worked-example.md): a complete sample with realistic accomplishment bullets, readable directly by a chatbot.
 - [Worked example — self-contained HTML](worked-example.html): the same sample with full styling and print CSS. Download the file, open it locally, customize the content and CSS, then use the browser's Print → Save as PDF. It uses no external fonts, assets, scripts or accounts. Select A4 or Letter as appropriate (the included stylesheet defaults to Letter), and inspect print preview after edits.
 
@@ -13,13 +14,13 @@ All sample names, organizations, accomplishments and numbers are fictional. Neve
 
 ## Templates included here
 
-| Template | Best for |
-| --- | --- |
-| [Professional / experienced](professional.md) | Work history and measurable impact first. |
-| [Early career / career transition](early-career.md) | Relevant skills, studies, projects and transferable experience. |
-| [Technical / research](technical-research.md) | Technical depth, selected projects, research and publications. |
+| Template | Best for | Complete fictional example | PDF preview |
+| --- | --- | --- | --- |
+| [Professional / experienced](professional.md) | Work history and measurable impact first. | [Editable Markdown](professional-example.md) | [View PDF](professional-example.pdf) |
+| [Early career / career transition](early-career.md) | Relevant skills, studies, projects and transferable experience. | [Editable Markdown](early-career-example.md) | [View PDF](early-career-example.pdf) |
+| [Technical / research](technical-research.md) | Technical depth, selected projects, research and publications. | [Editable Markdown](technical-research-example.md) | [View PDF](technical-research-example.pdf) |
 
-Copy one into your private workspace or paste it into a Markdown editor or Oh My CV. These are original starting layouts, not someone else's personal résumé. Remove every placeholder and irrelevant section.
+Open any PDF to compare the finished layouts on GitHub. Each is an original, fictional sample, not an applicant's résumé. Copy one into your private workspace or paste it into a Markdown editor or Oh My CV. These are original starting layouts, not someone else's personal résumé. Remove every placeholder and irrelevant section.
 
 ## Other template sources
 

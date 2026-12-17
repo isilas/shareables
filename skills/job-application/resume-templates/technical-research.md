@@ -1,3 +1,5 @@
+> [View a completed PDF example](technical-research-example.pdf) · [Editable fictional example](technical-research-example.md). Remove this note from your own résumé.
+
 # [First Last]
 
 [Technical / research specialization]  

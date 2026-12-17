@@ -21,6 +21,8 @@ Ask these conversationally, one or two at a time. It is fine not to know your ex
 - What compensation are you targeting? If comfortable, specify a private minimum and stretch goal, currency, annual/hourly basis, base versus total compensation and any location differences. Is the minimum a hard requirement or a preference? Leave unknowns open. Do not share private salary thresholds with employers without approval.
 - Where do you want to work (cities, countries, remote/hybrid)? For each country, if relevant, what authorization do you already have, and what employer support or sponsorship would you need? Skip if not applicable; do not provide government ID numbers or private documents.
 
+- Would you like a daily job scraper/search that finds new matching jobs based on your Master Application Profile? If yes, choose method, frequency, time/timezone and shortlist size; if no, keep manual search.
+
 Propose 3–5 role families and adjacent titles using confirmed strengths and interests, then ask the applicant to rank or revise them. Distinguish immediately realistic roles from aspirational ones.
 
 ## Confirmed experience and achievements
@@ -38,6 +40,7 @@ _Leave blank — fill after the interview._
 - Locations, remote/hybrid preference, willingness to relocate
 - Work authorization and sponsorship needs by country (only confirmed answers)
 - Compensation: target, optional private minimum and stretch, currency, annual/hourly basis, base/total pay, location and hard filter versus preference; approved employer-facing answer (separate, if confirmed)
+- Daily discovery: opt-in/decline/open; chosen method, schedule/timezone, shortlist size; link to Search settings. Every run reads this current profile.
 - Availability and notice period
 - Employment history, education, credentials, skills, contact details and approved résumé/LinkedIn/portfolio links
 - Reusable screening answers: exact question, confirmed answer and date

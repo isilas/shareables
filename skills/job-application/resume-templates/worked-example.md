@@ -1,3 +1,5 @@
+> [View PDF](worked-example.pdf) · [Editable HTML](worked-example.html). Remove this note when customizing.
+
 <!-- FICTIONAL EXAMPLE: All names, organizations, accomplishments and metrics are illustrative. Replace all example content with the applicant's confirmed facts before use. -->
 
 # Jordan Taylor

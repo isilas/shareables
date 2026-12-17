@@ -1,3 +1,5 @@
+> [View a completed PDF example](professional-example.pdf) · [Editable fictional example](professional-example.md). Remove this note from your own résumé.
+
 # [First Last]
 
 [Target role or professional positioning]  

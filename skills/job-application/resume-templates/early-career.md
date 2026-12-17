@@ -1,3 +1,5 @@
+> [View a completed PDF example](early-career-example.pdf) · [Editable fictional example](early-career-example.md). Remove this note from your own résumé.
+
 # [First Last]
 
 [Target role or career direction]  

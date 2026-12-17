@@ -17,6 +17,8 @@ How would you like to find jobs? Choose role families, locations, remote eligibi
 
 ## Daily search and quick capture
 
+Ask during the interview whether the applicant wants a daily job scraper/search. Only schedule if they opt in and a test succeeds. Each run reads the latest confirmed Master Application Profile, this Search page and the current tracker; stop and report if profile access is unavailable. Refresh local scanner criteria from the profile each run, without exposing private data.
+
 Use the [daily discovery guide](../../daily-job-discovery.md) for setup, a recurring chatbot prompt and the screenshot workflow. Test that the assistant can search and write to your own tracker before scheduling anything. If scheduling is unavailable, set a reminder and run the search manually.
 
 When you see a job, upload a screenshot or paste a link and say **add**. The assistant finds the exact employer posting, checks duplicates, records the role and reports the outcome. It must not submit an application.

@@ -37,11 +37,11 @@ The interview also helps you figure out what you're actually looking for:
 
 Ask the chatbot to suggest three to five role families and adjacent job titles, explaining their fit. Rank or refine them before starting the search. You can leave salary or other preferences open if you're unsure.
 
-During the interview, ask which locations and countries the applicant wants to work in, their existing work authorization in each, and whether they need any employer support; skip this if not relevant and never assume a particular nationality or visa. After the interview, record confirmed experience, achievements, goals, target roles, location and applicable authorization, compensation, availability and standard application answers. No made-up metrics or credentials; anything unknown stays open.
+During the interview, ask which locations and countries the applicant wants to work in, their existing work authorization in each, and whether they need any employer support; skip this if not relevant and never assume a particular nationality or visa. Ask during the interview: **Would you like me to set up a daily job scraper/search based on your Master Application Profile?** If yes, choose the method, local run time/timezone and shortlist size; otherwise keep discovery manual. After the interview, record confirmed experience, achievements, goals, target roles, location and applicable authorization, compensation, availability and standard application answers. No made-up metrics or credentials; anything unknown stays open.
 
 **5. Choose and customize a résumé template**
 
-Start with an existing résumé you like or choose from the [résumé template guide](resume-templates/). Start with the [complete Markdown example](resume-templates/worked-example.md) or [editable HTML version](resume-templates/worked-example.html) directly from GitHub, without using another website. It also includes three editable Markdown layouts, Oh My CV (the author's preferred tool), Word/Google Docs, LaTeX and visual builders. Customize the layout, wording and section order for your goals, using the interview-confirmed experience. Keep an editable master and an approved PDF.
+Start with an existing résumé you like or choose from the [résumé template guide](resume-templates/). Start with the [complete Markdown example](resume-templates/worked-example.md) or [editable HTML version](resume-templates/worked-example.html) directly from GitHub, without using another website. It also includes three editable Markdown layouts with completed PDF examples, Oh My CV (the author's preferred tool), Word/Google Docs, LaTeX and visual builders. Customize the layout, wording and section order for your goals, using the interview-confirmed experience. Keep an editable master and an approved PDF.
 
 **6. Gather evidence and optionally build a portfolio**
 
@@ -53,7 +53,7 @@ Collect pictures of projects, screenshots, reports, demos, publications, awards 
 
 Choose titles, locations, remote options, sources, requirements and search frequency. The tracker keeps next actions, deadlines, networking and interview history.
 
-**Set up a daily job search.** Choose a scheduled chatbot search, Career-Ops' local scanner, Google Jobs searches, LinkedIn daily alerts or employer alerts. The [daily job discovery guide](daily-job-discovery.md) has setup steps and a copy-paste prompt for finding, checking and adding new matching roles to your tracker. Test a run before scheduling it.
+**Optional: set up a daily job search.** Every scheduled run reads the latest Master Application Profile, Search preferences and tracker before searching; do not schedule if the applicant declines. Choose a scheduled chatbot search, Career-Ops' local scanner, Google Jobs searches, LinkedIn daily alerts or employer alerts. The [daily job discovery guide](daily-job-discovery.md) has setup steps and a copy-paste prompt for finding, checking and adding new matching roles to your tracker. Test a run before scheduling it.
 
 **See an interesting job?** Take a screenshot, upload it to your chatbot and simply say **“add”**. The assistant should find the official employer posting, check for duplicates, add the job to your existing tracker and tell you what was saved. A job link works too. No application is submitted.
 
