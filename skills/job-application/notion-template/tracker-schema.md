@@ -19,7 +19,7 @@ Blank public template, synchronized with the working tracker on 2026-12-16. It c
 | Priority | Select | 1 – Apply First, 2 – Apply This Week, 3 – Apply Soon, 4 – Lower Priority |
 | Date Applied | Date | Actual submission date |
 | Job URL | URL | Exact official employer posting only |
-| Notes | Text | Verification evidence, alignment decision, outcomes and compensation currency |
+| Notes | Text | Official employer-site verification date and evidence, alignment decision, outcomes and compensation currency |
 | Contact | Text |  |
 | Work authorization assessment | Text | Record relevant employer wording, source/date, and any open question; no sensitive ID or credential data. |
 | Work authorization confirmed | Checkbox | Check only when specific employer support needed for this role is explicitly confirmed. Unchecked means unconfirmed, not ineligible. |

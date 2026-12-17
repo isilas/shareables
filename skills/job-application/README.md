@@ -51,9 +51,9 @@ Collect pictures of projects, screenshots, reports, demos, publications, awards 
 
 > Ask me how I'd like to search, save my preferences, and find matching roles on official employer websites.
 
-Choose titles, locations, remote options, sources, requirements and search frequency. The tracker keeps next actions, deadlines, networking and interview history.
+Choose titles, locations, remote options, a priority employer watchlist, requirements and search frequency. **Every search must visit and search companies' official careers websites or officially linked ATS portals directly.** Google Jobs, LinkedIn, Indeed and alerts are only additional leads, not verified postings. The tracker keeps next actions, deadlines, networking and interview history.
 
-**Optional: set up a daily job search.** Every scheduled run reads the latest Master Application Profile, Search preferences and tracker before searching; do not schedule if the applicant declines. Choose a scheduled chatbot search, Career-Ops' local scanner, Google Jobs searches, LinkedIn daily alerts or employer alerts. The [daily job discovery guide](daily-job-discovery.md) has setup steps and a copy-paste prompt for finding, checking and adding new matching roles to your tracker. Test a run before scheduling it.
+**Optional: set up a daily job search.** Every scheduled run reads the latest Master Application Profile, Search preferences and tracker before searching; do not schedule if the applicant declines. Choose a scheduled chatbot search, Career-Ops' local scanner, Google Jobs searches, LinkedIn daily alerts or employer alerts. The [daily job discovery guide](daily-job-discovery.md) has setup steps and a copy-paste prompt for finding, checking and adding new matching roles to your tracker. Test a run before scheduling it. The assistant must open each exact official job page before adding it; no unverified board listings in the automatic To Apply shortlist. Report companies actually checked and any inaccessible sites.
 
 **See an interesting job?** Take a screenshot, upload it to your chatbot and simply say **“add”**. The assistant should find the official employer posting, check for duplicates, add the job to your existing tracker and tell you what was saved. A job link works too. No application is submitted.
 
