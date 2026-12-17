@@ -6,7 +6,7 @@ license: MIT
 
 # Job Application
 
-Version 1.5.0
+Version 1.5.1
 
 Prepare a truthful, targeted job application using an existing experience library, a résumé template, the actual job description and a user-controlled application tracker. Use when asked to apply, prepare, tailor, or tee up a specific job. The deliverable is a review-ready application, not an automatic submission.
 
@@ -41,7 +41,7 @@ Summarize each story in the applicant's own language: context → individual con
 
 Mark each field confirmed or open. When a form later asks something open or new, ask once, then write the confirmed answer back with the date so it can be reused.
 
-**Résumé template choice.** After confirming the Master Application Profile, check for an existing résumé template the applicant likes. Offer a short list from the [résumé template guide](resume-templates/), including the bundled professional, early-career and technical/research Markdown layouts, Oh My CV (Markdown/CSS), Word/Google Docs, LaTeX and visual builders. Ask the applicant to choose an editor, design and section order; encourage customization of typography, spacing, content and layout to fit their audience. Populate only from confirmed stories. Preserve an editable private master and approved PDF; inspect the output and copy-paste/text extraction. No template guarantees ATS performance. Never upload private information to an external builder without the applicant's approval.
+**Résumé template choice.** After confirming the Master Application Profile, check for an existing résumé template the applicant likes. Read the repository's self-contained [worked example Markdown](resume-templates/worked-example.md) and [printable HTML](resume-templates/worked-example.html) as the default starting point; no external browsing or résumé-builder account is required. The example is fictional, so replace every detail with the applicant's verified facts and never reuse its claims. Offer a short list from the [résumé template guide](resume-templates/), including the bundled professional, early-career and technical/research Markdown layouts, Oh My CV (Markdown/CSS), Word/Google Docs, LaTeX and visual builders. Ask the applicant to choose an editor, design and section order; encourage customization of typography, spacing, content and layout to fit their audience. Populate only from confirmed stories. Preserve an editable private master and approved PDF; inspect the output and copy-paste/text extraction. No template guarantees ATS performance. Never upload private information to an external builder without the applicant's approval.
 
 **Portfolio option.** Ask whether the applicant wants a portfolio. If yes, request a headshot and original project pictures/screenshots, captions, links and proof, including who created them and whether publication is permitted. Store private source material in Resumes and portfolios; record approved public assets separately. Offer the [Portfolio Website Creation skill](../portfolio-website-creation/SKILL.md) and reuse confirmed impact stories instead of repeating the interview. Do not publish anything or expose confidential work without approval.
 
@@ -141,6 +141,8 @@ Capture confirmed corrections to experience records and approved recurring workf
 Use the job-application skill for this posting: [job URL]. Use my approved résumé and experience library, prepare the packet, fill the application where possible, and leave it ready for my review. Do not submit.
 
 ## Changelog
+
+- 1.5.1 (2026-12-16): Included a self-contained worked résumé in Markdown and editable HTML/print CSS for direct agent use.
 
 - 1.5.0 (2026-12-16): Added résumé template choices with three original Markdown starters and a targeted networking and outreach playbook.
 

@@ -2,6 +2,15 @@
 
 Pick a layout that fits your experience, target role and preferred editor. Start from the included Markdown examples or explore an external resource below. You can switch formats at any time; keep one editable master and your verified experience library separate from each tailored version.
 
+## Start here: a complete worked example
+
+**No résumé-builder website is required.** Use either version of the same original fictional sample:
+
+- [Worked example — Markdown](worked-example.md): a complete sample with realistic accomplishment bullets, readable directly by a chatbot.
+- [Worked example — self-contained HTML](worked-example.html): the same sample with full styling and print CSS. Download the file, open it locally, customize the content and CSS, then use the browser's Print → Save as PDF. It uses no external fonts, assets, scripts or accounts. Select A4 or Letter as appropriate (the included stylesheet defaults to Letter), and inspect print preview after edits.
+
+All sample names, organizations, accomplishments and numbers are fictional. Never copy the example's claims into your résumé. Replace every detail using confirmed facts from your own Master Application Profile and remove the sample warning only when the new résumé is accurate. These files are the default starting point for a chatbot; the external links below are optional.
+
 ## Templates included here
 
 | Template | Best for |
@@ -26,7 +35,7 @@ These are links to independent resources, not redistributed templates. Check cur
 
 ## Customize it
 
-1. Choose an editor, layout and target role. Ask whether the applicant already has a résumé they like before replacing it. Show at least two appropriate options with the tradeoffs.
+1. Choose an editor, layout and target role. Ask whether the applicant already has a résumé they like before replacing it. Show at least two appropriate options with the tradeoffs, starting with the repository files. Do not require an external service.
 2. Use the interview-confirmed Master Application Profile to fill the template. Lead with accomplishments and relevant skills; put education first only when it strengthens the case (for example, early career).
 3. Customize the typography, section order, colors and spacing to your preference. Keep clear headings, dates, readable type and enough whitespace. Prefer a single-column layout and text over icons-only labels for applications that use automated parsing. A visually rich portfolio can be separate.
 4. Turn each verified story into a concise bullet: **action + problem/scope + approach + result**. Use specific numbers only when confirmed; a meaningful qualitative outcome is better than a made-up statistic. Keep job titles and dates accurate.

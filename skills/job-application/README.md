@@ -32,7 +32,7 @@ During the interview, ask which locations and countries the applicant wants to w
 
 **5. Choose and customize a résumé template**
 
-Start with an existing résumé you like or choose from the [résumé template guide](resume-templates/). It includes three editable Markdown layouts, Oh My CV (the author's preferred tool), Word/Google Docs, LaTeX and visual builders. Customize the layout, wording and section order for your goals, using the interview-confirmed experience. Keep an editable master and an approved PDF.
+Start with an existing résumé you like or choose from the [résumé template guide](resume-templates/). Start with the [complete Markdown example](resume-templates/worked-example.md) or [editable HTML version](resume-templates/worked-example.html) directly from GitHub, without using another website. It also includes three editable Markdown layouts, Oh My CV (the author's preferred tool), Word/Google Docs, LaTeX and visual builders. Customize the layout, wording and section order for your goals, using the interview-confirmed experience. Keep an editable master and an approved PDF.
 
 **6. Gather evidence and optionally build a portfolio**
 
