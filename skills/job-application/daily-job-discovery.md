@@ -18,8 +18,8 @@ For local scanning, only use public APIs or other permitted sources. Respect sit
 
 Ask the applicant to confirm:
 
-- Role families and adjacent titles, preferred employers and industries.
-- Locations, remote/hybrid preferences, relevant work authorization and sponsorship needs, salary expectations and deal-breakers.
+- Reuse the interview-confirmed ranked role families and adjacent titles, preferred day-to-day work, scope/seniority, employers, industries and career priorities.
+- Locations, remote/hybrid preferences, relevant work authorization and sponsorship needs, compensation target/currency (base or total, annual or hourly) and deal-breakers. Honor any confirmed hard compensation filter; flag missing or incomparable pay for review by default rather than inventing an amount.
 - Minimum evidence-match threshold (if desired), maximum new roles per run, and what merits a career-alignment star.
 - Daily or weekly frequency, preferred local time/timezone, and destinations (a private Notion tracker or local Markdown/CSV).
 
@@ -27,7 +27,7 @@ Run a manual search first to test whether the results are relevant and writes ac
 
 **Copy this prompt into your chatbot:**
 
-> Every morning at my chosen time, read my confirmed Master Application Profile, Search preferences and current job tracker. Find new relevant openings from my employer watchlist, public job boards, Google job results, LinkedIn job alerts (when accessible) and official careers pages. Look for my target titles and adjacent roles in my selected locations. Check the exact official employer posting and whether it is still open. Prioritize recent postings with evidence of a strong match, explain genuine gaps and flag uncertain work-authorization requirements. Deduplicate against my current tracker by employer/title/location/requisition and URL. Add qualifying new roles to To Apply with their exact official URL, posting date if known, location, compensation if advertised, fit evidence, priority, and next action. Keep prior applications, contacts and notes intact; follow the tracker freshness rules and preserve Stale history. Give me a concise summary of what was actually added, skipped, unverified, or needs attention. Do not apply, contact anyone or submit forms. If you cannot access the tracker, provide a paste-ready list and say that nothing was saved.
+> Every morning at my chosen time, read my confirmed Master Application Profile, Search preferences and current job tracker. Find new relevant openings from my employer watchlist, public job boards, Google job results, LinkedIn job alerts (when accessible) and official careers pages. Look for my ranked target titles and adjacent roles in my selected locations, using my confirmed work preferences, scope, career priorities and compensation criteria. Flag undisclosed or incomparable pay for review unless I have explicitly chosen a different filter. Check the exact official employer posting and whether it is still open. Prioritize recent postings with evidence of a strong match, explain genuine gaps and flag uncertain work-authorization requirements. Deduplicate against my current tracker by employer/title/location/requisition and URL. Add qualifying new roles to To Apply with their exact official URL, posting date if known, location, compensation if advertised, fit evidence, priority, and next action. Keep prior applications, contacts and notes intact; follow the tracker freshness rules and preserve Stale history. Give me a concise summary of what was actually added, skipped, unverified, or needs attention. Do not apply, contact anyone or submit forms. If you cannot access the tracker, provide a paste-ready list and say that nothing was saved.
 
 Start with a manageable shortlist (e.g., five strong new roles), and adjust based on actual relevance. A scheduled run with no new qualifying jobs should say so rather than manufacture results.
 
